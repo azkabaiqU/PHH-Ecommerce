@@ -1,0 +1,933 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyPU3 Access - Terms & Policies | PHH</title>
+    <meta name="description" content="Privacy Policy, Information Security Policy and Service Level Agreement for MyPU3 Access.">
+    <link rel="icon" href="/assets/img/mypu3-logo.png" type="image/png" />
+
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free/css/all.min.css">
+    <!-- JavaScript & CSS Styles -->
+    <link rel="stylesheet" href="/src/css/style.css">
+    <script src="/src/js/script.js" defer></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        /* Gaya khusus halaman MyPU3 — palet & font diambil dari aplikasi MyPU3 Access (HCM app, brand phh) */
+        .mypu, .mypu *:not([class*="fa-"]) { font-family: 'Plus Jakarta Sans', Arial, sans-serif; }
+        .mypu { color: #1B2559; }
+        .mp-canvas { background: linear-gradient(180deg, #F8FAFF 0%, #EFF1FF 100%); }
+        .mp-grad { background: linear-gradient(135deg, #5B6CFF 0%, #8E7BFF 100%); }
+        .mp-sky { background: linear-gradient(135deg, #60A5FA 0%, #38BDF8 100%); }
+        .mp-mint { background: linear-gradient(135deg, #34D399 0%, #10B981 100%); }
+        .mp-sunset { background: linear-gradient(135deg, #FBBF24 0%, #FB7185 100%); }
+        .mp-coral { background: linear-gradient(135deg, #FF7A6B 0%, #EF4444 100%); }
+        .mp-pink { background: linear-gradient(135deg, #FF6B9D 0%, #8E7BFF 100%); }
+        .mp-text-grad { background: linear-gradient(135deg, #5B6CFF 0%, #0EA5E9 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
+        .mp-muted { color: #8A93B8; }
+        .mp-card { background: #fff; border-radius: 24px; box-shadow: 0 10px 30px rgba(91,108,255,.08); transition: transform .25s, box-shadow .25s; }
+        .mp-card:hover { transform: translateY(-4px); box-shadow: 0 18px 40px rgba(91,108,255,.16); }
+        .mp-chip { width: 48px; height: 48px; border-radius: 16px; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 1.1rem; box-shadow: 0 8px 18px rgba(91,108,255,.25); }
+        .mp-blob { position: absolute; border-radius: 9999px; filter: blur(70px); opacity: .45; pointer-events: none; }
+        .mp-btn { display: inline-flex; align-items: center; gap: .5rem; padding: .9rem 1.6rem; border-radius: 9999px; font-weight: 700; font-size: .9rem; transition: transform .2s, box-shadow .2s; }
+        .mp-btn:hover { transform: translateY(-2px); }
+        .mp-btn-primary { color: #fff; background: linear-gradient(135deg, #5B6CFF 0%, #8E7BFF 100%); box-shadow: 0 12px 24px rgba(91,108,255,.35); }
+        .mp-btn-ghost { color: #5B6CFF; background: #fff; box-shadow: 0 6px 16px rgba(27,37,89,.08); }
+
+        /* Mockup HP */
+        .phone { width: 260px; height: 540px; border-radius: 42px; background: #1B2559; padding: 10px; box-shadow: 0 40px 80px rgba(27,37,89,.30); }
+        .phone-screen { width: 100%; height: 100%; border-radius: 33px; overflow: hidden; background: #F5F7FF; position: relative; }
+        .phone-notch { position: absolute; top: 8px; left: 50%; transform: translateX(-50%); width: 80px; height: 20px; border-radius: 9999px; background: #1B2559; z-index: 2; }
+        .qa { display: flex; flex-direction: column; align-items: center; gap: 5px; font-size: 8.5px; font-weight: 600; color: #1B2559; text-align: center; line-height: 1.1; }
+        .qa span.ic { width: 38px; height: 38px; border-radius: 13px; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 14px; }
+        @keyframes mp-float { 0%,100% { translate: 0 0; } 50% { translate: 0 -10px; } }
+        .mp-float { animation: mp-float 6s ease-in-out infinite; }
+        .mp-float-slow { animation: mp-float 8s ease-in-out infinite; }
+        @media (prefers-reduced-motion: reduce) { .mp-float, .mp-float-slow { animation: none; } }
+    </style>
+    <style>
+        .legal h3 { font-weight: 700; color: #1B2559; font-size: 1.05rem; margin-top: 1.9rem; margin-bottom: .6rem; }
+        .legal p { margin-bottom: .8rem; line-height: 1.8; overflow-wrap: anywhere; }
+        .legal ul { margin-bottom: .9rem; }
+        .legal li { position: relative; padding-left: 1.4rem; margin-bottom: .45rem; line-height: 1.7; }
+        .legal li::before { content: ''; position: absolute; left: .25rem; top: .7em; width: 6px; height: 6px; border-radius: 9999px; background: linear-gradient(135deg, #5B6CFF, #8E7BFF); }
+        .legal strong { color: #1B2559; font-weight: 700; }
+        .toc-link.active { color: #fff; background: linear-gradient(135deg, #5B6CFF 0%, #8E7BFF 100%); box-shadow: 0 8px 18px rgba(91,108,255,.3); }
+    </style>
+</head>
+
+<body class="bg-white">
+    <!-- Overlay -->
+    <div id="overlay" class="fixed inset-0 bg-black bg-opacity-50 z-30 hidden transition-opacity duration-300"></div>
+
+    <!-- Navbar -->
+    <!-- Navbar -->
+    <nav id="navbar"
+        class="fixed z-40 top-0 left-0 w-full noscroll duration-200 overflow-visible text-white bg-[#1C3D69] ">
+        <div class="relative flex justify-between items-center lg:px-16 md:px-8 px-4  sm:py-3 py-0">
+            <!-- logo -->
+            <button onclick="window.location.href='/index.html'" class="flex items-center | overflow-hidden h-[40px] ">
+                <img src="/assets/img/white-logo.png" alt="Logo" class="sm:w-32 w-20">
+            </button>
+
+            <!-- desktop menu -->
+            <div class="hidden md:flex items-center | text-white font-light ">
+                <!-- list -->
+                <ul class=" flex justify-center items-center ">
+                    <!-- about -->
+                    <li>
+                        <a class="px-4 py-4  bg-[#132a47]/0 hover:bg-[#132a47]" href="/src/html/about.html" data-i18n="nav_about">About</a>
+                    </li>
+                    <!-- Products -->
+                    <li class="dropdown-group group relative">
+                        <a href="#"
+                            class="dropdown-toggle bg-[#132a47]/0 group-hover:bg-[#132a47] duration-200 px-4 py-4 flex items-center space-x-2">
+                            <span data-i18n="nav_products">Products</span>
+                            <span class="angle-up inline"><i class="fa-solid fa-angle-up"></i></span>
+                            <span class="angle-down hidden"><i class="fa-solid fa-angle-down"></i></span>
+                        </a>
+                        <div
+                            class="dropdown-content overflow-hidden max-h-0 transition-all duration-300 bg-[#132a47] absolute  w-[220px] z-50">
+                            <ul>
+                                <li><button
+                                        class="w-full py-3 px-4 text-left hover:bg-[#1b3b5f] hover:pl-7 duration-100"
+                                        onclick="window.location.href='/src/html/hakudo.html'">Hakudo</button></li>
+                                <li><button
+                                        class="w-full py-3 px-4 text-left hover:bg-[#1b3b5f] hover:pl-7 duration-100"
+                                        onclick="window.location.href='/src/html/nipponKoshuha.html'">Nippon Koshuha
+                                        Steel</button></li>
+                                <li><button
+                                        class="w-full py-3 px-4 text-left hover:bg-[#1b3b5f] hover:pl-7 duration-100"
+                                        onclick="window.location.href='/src/html/globalLeader.html'">Global Leader
+                                        Carbon
+                                        Material</button></li>
+                                <li><button
+                                        class="w-full py-3 px-4 text-left hover:bg-[#1b3b5f] hover:pl-7 duration-100"
+                                        onclick="window.location.href='/src/html/metalProduct.html'">Metal
+                                        Material</button>
+                                </li>
+                            </ul>
+                        </div>
+                    </li>
+                    <!-- Services -->
+                    <li class="dropdown-group group relative">
+                        <a href="#"
+                            class="dropdown-toggle bg-[#132a47]/0 group-hover:bg-[#132a47] duration-200 px-4 py-4 flex items-center space-x-2">
+                            <span data-i18n="nav_services">Services</span>
+                            <span class="angle-up inline"><i class="fa-solid fa-angle-up"></i></span>
+                            <span class="angle-down hidden"><i class="fa-solid fa-angle-down"></i></span>
+                        </a>
+                        <!-- dropdown utama -->
+                        <div
+                            class="dropdown-content absolute left-0 hidden group-hover:block bg-[#132a47] w-[220px] z-50">
+                            <ul>
+                                <!-- Malaysia -->
+                                <li class="relative group/child">
+                                    <a href="/src/html/machineData.html"
+                                        class="w-full py-3 px-4 flex items-center text-left hover:bg-[#1b3b5f] hover:pl-7 duration-100">
+                                        <span data-i18n="nav_malaysia">Malaysia</span>
+                                        <span><img class="w-7 ml-3"
+                                                src="https://upload.wikimedia.org/wikipedia/commons/6/66/Flag_of_Malaysia.svg"
+                                                alt=""></span>
+                                    </a>
+                                    <!-- Submenu Malaysia -->
+                                    <ul
+                                        class="absolute left-full top-0 hidden group-hover/child:block bg-[#132a47] w-[250px] shadow-lg z-50">
+                                        <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
+                                                onclick="window.location.href='/src/html/machineData.html#LaserCutting'">Laser
+                                                Cutting</button></li>
+                                        <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
+                                                onclick="window.location.href='/src/html/machineData.html#CncGantry'">CNC
+                                                Gantry Plasma Flame Cutting</button></li>
+                                        <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
+                                                onclick="window.location.href='/src/html/machineData.html#AluminiumCutting'">Aluminium
+                                                Cutting and Milling</button></li>
+                                        <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
+                                                onclick="window.location.href='/src/html/machineData.html#BandsawMachine'">Bandsaw
+                                                Machine</button></li>
+                                        <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
+                                                onclick="window.location.href='/src/html/machineData.html#ManualCut'">Manual
+                                                Cut</button></li>
+                                        <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
+                                                onclick="window.location.href='/src/html/machineData.html#Milling'">Milling</button>
+                                        </li>
+                                        <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
+                                                onclick="window.location.href='/src/html/machineData.html#RoughGrinding'">Rough
+                                                Grinding</button></li>
+                                        <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
+                                                onclick="window.location.href='/src/html/machineData.html#CncMachining'">CNC
+                                                Machining</button></li>
+                                        <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
+                                                onclick="window.location.href='/src/html/machineData.html#SurfaceGrinding'">Surface Grinding</button></li>
+                                        <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
+                                                onclick="window.location.href='/src/html/machineData.html#Logistic'">Logistics</button>
+                                        </li>
+                                        <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
+                                                onclick="window.location.href='/src/html/machineData.html#Others'">Others</button>
+                                        </li>
+                                    </ul>
+                                </li>
+                                <!-- Indonesia -->
+                                <li class="relative group/child">
+                                    <a href="/src/html/machineDataIndo.html"
+                                        class="w-full py-3 px-4 flex items-center text-left hover:bg-[#1b3b5f] hover:pl-7 duration-100">
+                                        <span data-i18n="nav_indonesia">Indonesia</span>
+                                        <span><img class="w-7 ml-3"
+                                                src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Flag_of_Indonesia.svg/800px-Flag_of_Indonesia.svg.png"
+                                                alt=""></span>
+                                    </a>
+                                    <!-- Submenu Indonesia -->
+                                    <ul
+                                        class="absolute left-full top-0 hidden group-hover/child:block bg-[#132a47] w-[250px] shadow-lg z-50">
+                                        <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
+                                                onclick="window.location.href='/src/html/machineDataIndo.html#CncGantry'">CNC
+                                                Gantry Plasma Flame Cutting</button></li>
+                                        <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
+                                                onclick="window.location.href='/src/html/machineDataIndo.html#Aluminium'">Aluminium
+                                                Cutting and Milling</button></li>
+                                        <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
+                                                onclick="window.location.href='/src/html/machineDataIndo.html#Bandsaw'">Bandsaw
+                                                Machine</button></li>
+                                        <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
+                                                onclick="window.location.href='/src/html/machineDataIndo.html#ManualCut'">Manual
+                                                Cut</button></li>
+                                        <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
+                                                onclick="window.location.href='/src/html/machineDataIndo.html#Milling'">Milling</button>
+                                        </li>
+                                        <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
+                                                onclick="window.location.href='/src/html/machineDataIndo.html#CNCMachining'">CNC
+                                                Machining</button></li>
+                                        <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
+                                                onclick="window.location.href='/src/html/machineDataIndo.html#Surface'">Surface
+                                                Grinding</button></li>
+                                    </ul>
+                                </li>
+                            </ul>
+                        </div>
+                    </li>
+                    <li>
+                        <a class="px-4 py-4 bg-[#132a47]/0 hover:bg-[#132a47]" href="#" data-i18n="nav_events_news">Events & News</a>
+                    </li>
+                    <li>
+                        <a class="px-4 py-4  bg-[#132a47]/0 hover:bg-[#132a47]"
+                            href="/src/html/contact.html" data-i18n="nav_contact">Contact</a>
+                    </li>
+                </ul>
+
+                <!-- shop,profile, lang dropdown -->
+                <div class="flex items-center space-x-6 ml-6 ">
+                    <i class="fa-solid fa-cart-shopping cursor-pointer"></i>
+                    <i class="fa-solid fa-user cursor-pointer"></i>
+
+                    <!-- Language Selector -->
+                    <div class="dropdown-group group relative">
+                        <button class="flex items-center space-x-1 cursor-pointer dropdown-toggle hover:text-white/80 transition" id="lang-selector-btn">
+                            <i class="fa-solid fa-globe"></i>
+                            <span id="current-lang-display" class="uppercase text-sm font-medium">EN</span>
+                        </button>
+                        <div class="dropdown-content overflow-hidden max-h-0 transition-all duration-300 bg-[#132a47] absolute right-0 top-full mt-4 w-[240px] z-50">
+                            <ul class="py-2 text-sm text-white/90">
+                                <li><button onclick="setLanguage('ms')" class="w-full flex items-center space-x-3 px-4 py-3 hover:bg-[#1b3b5f]"><img src="https://upload.wikimedia.org/wikipedia/commons/6/66/Flag_of_Malaysia.svg" class="w-5 h-[14px] object-cover rounded-sm border border-white/20"> <span class="whitespace-nowrap">BAHASA MALAYSIA</span></button></li>
+                                <li><button onclick="setLanguage('en')" class="w-full flex items-center space-x-3 px-4 py-3 hover:bg-[#1b3b5f]"><img src="https://upload.wikimedia.org/wikipedia/en/a/ae/Flag_of_the_United_Kingdom.svg" class="w-5 h-[14px] object-cover rounded-sm border border-white/20"> <span>ENGLISH</span></button></li>
+                                <li><button onclick="setLanguage('zh')" class="w-full flex items-center space-x-3 px-4 py-3 hover:bg-[#1b3b5f]"><img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Flag_of_the_People%27s_Republic_of_China.svg" class="w-5 h-[14px] object-cover rounded-sm border border-white/20"> <span>CHINESE</span></button></li>
+                                <li><button onclick="setLanguage('ja')" class="w-full flex items-center space-x-3 px-4 py-3 hover:bg-[#1b3b5f]"><img src="https://upload.wikimedia.org/wikipedia/en/9/9e/Flag_of_Japan.svg" class="w-5 h-[14px] object-cover rounded-sm border border-white/20"> <span>JAPANESE</span></button></li>
+                                <li><button onclick="setLanguage('id')" class="w-full flex items-center space-x-3 px-4 py-3 hover:bg-[#1b3b5f]"><img src="https://upload.wikimedia.org/wikipedia/commons/9/9f/Flag_of_Indonesia.svg" class="w-5 h-[14px] object-cover rounded-sm border border-white/20"> <span>INDONESIA</span></button></li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!--  Burger -->
+            <button id="mobileMenuToggle" class="py-4 md:hidden">
+                <i class="fa-solid fa-bars text-lg"></i>
+            </button>
+        </div>
+        <!-- mobile navbar -->
+        <div id="mobileMenu" class="max-h-0 relative w-full  top-18 bg-[#1C3D69] overflow-hidden  duration-500">
+            <ul class=" w-full m:text-base text-sm">
+                <li><a class="py-3 px-4 w-full block bg-[#132a47]/0 hover:bg-[#132a47]"
+                        href="/src/html/about.html" data-i18n="nav_about">About</a></li>
+                <!-- Products mobile nav -->
+                <li class="dropdown-group hover:bg-[#132a47] duration-100">
+                    <a class="py-3 px-4 w-full block flex justify-between items-center cursor-pointer dropdown-toggle">
+                        <span data-i18n="nav_products">Products</span>
+                        <span class="angle-up inline"><i class="fa-solid fa-angle-up"></i></span>
+                        <span class="angle-down hidden"><i class="fa-solid fa-angle-down"></i></span>
+                    </a>
+                    <ul class="dropdown-content overflow-hidden max-h-0 transition-all duration-300">
+                        <li><a class="py-3 pr-4 pl-10 hover:pl-14 duration-200 w-full block text-white/80 m:text-base text-sm"
+                                href="/src/html/hakudo.html">Hakudo</a></li>
+                        <li><a class="py-3 pr-4 pl-10 hover:pl-14 duration-200 w-full block text-white/80 m:text-base text-sm"
+                                href="/src/html/nipponKoshuha.html">Nippon Koshuha Steel</a></li>
+                        <li><a class="py-3 pr-4 pl-10 hover:pl-14 duration-200 w-full block text-white/80 m:text-base text-sm"
+                                href="/src/html/globalLeader.html">Global Leader Carbon
+                                Material</a></li>
+                        <li><a class="py-3 pr-4 pl-10 hover:pl-14 duration-200 w-full block text-white/80 m:text-base text-sm"
+                                href="/src/html/metalProduct.html">Metal
+                                Material</a></li>
+                    </ul>
+                </li>
+
+                <!-- Services mobile nav -->
+                <li class="dropdown-group bg-[#1C3D69] hover:bg-[#132a47] h-full">
+                    <a class="dropdown-toggle py-3 px-4 w-full block flex justify-between items-center text-sm sm:text-base cursor-pointer">
+                        <span data-i18n="nav_services">Services</span>
+                        <span class="angle-up inline"><i class="fa-solid fa-angle-up"></i></span>
+                        <span class="angle-down hidden"><i class="fa-solid fa-angle-down"></i></span>
+                    </a>
+                    <ul class="dropdown-content relative max-h-0 overflow-hidden transition-all duration-300 bg-[#1C3D69]">
+                        <!-- Malaysia -->
+                        <li class="bg-[#132a47] z-10 relative">
+                            <button onclick="window.location.href='/src/html/machineData.html'"
+                                class="py-3 pl-8 w-full flex justify-between items-center text-sm sm:text-base text-white">
+                                <span class="flex items-center"><span data-i18n="nav_malaysia">Malaysia</span> <img class="w-7 ml-3"
+                                        src="https://upload.wikimedia.org/wikipedia/commons/6/66/Flag_of_Malaysia.svg"
+                                        alt=""></span>
+                            </button>
+                            <ul class="h-full bg-[#132a47] w-full transition-all duration-300 pl-12 text-xs">
+                                <li><a href="/src/html/machineData.html#LaserCutting" class="block py-2 text-white/70">Laser Cutting</a></li>
+                                <li><a href="/src/html/machineData.html#CncGantry" class="block py-2 text-white/70">CNC Gantry Plasma Flame Cutting</a></li>
+                                <li><a href="/src/html/machineData.html#AluminiumCutting" class="block py-2 text-white/70">Aluminium Cutting and Milling</a></li>
+                                <li><a href="/src/html/machineData.html#BandsawMachine" class="block py-2 text-white/70">Bandsaw Machine</a></li>
+                                <li><a href="/src/html/machineData.html#ManualCut" class="block py-2 text-white/70">Manual Cut</a></li>
+                                <li><a href="/src/html/machineData.html#Milling" class="block py-2 text-white/70">Milling</a></li>
+                                <li><a href="/src/html/machineData.html#RoughGrinding" class="block py-2 text-white/70">Rough Grinding</a></li>
+                                <li><a href="/src/html/machineData.html#CncMachining" class="block py-2 text-white/70">CNC Machining</a></li>
+                                <li><a href="/src/html/machineData.html#SurfaceGrinding" class="block py-2 text-white/70">Surface Grinding</a></li>
+                                <li><a href="/src/html/machineData.html#Logistic" class="block py-2 text-white/70">Logistics</a></li>
+                                <li><a href="/src/html/machineData.html#Others" class="block py-2 text-white/70">Others</a></li>
+                            </ul>
+                        </li>
+                        <!-- Indonesia -->
+                        <li class="bg-[#132a47] z-10 relative">
+                            <button onclick="window.location.href='/src/html/machineDataIndo.html'"
+                                class="py-3 pl-8 w-full flex justify-between items-center text-sm sm:text-base text-white">
+                                <span class="flex items-center"><span data-i18n="nav_indonesia">Indonesia</span><img class="w-7 ml-3"
+                                        src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Flag_of_Indonesia.svg/800px-Flag_of_Indonesia.svg.png"
+                                        alt=""></span>
+                            </button>
+                            <ul class="h-full bg-[#132a47] w-full transition-all duration-300 pl-12 text-xs">
+                                <li><a href="/src/html/machineDataIndo.html#CncGantry" class="block py-2 text-white/70">CNC Gantry Plasma Flame Cutting</a></li>
+                                <li><a href="/src/html/machineDataIndo.html#Aluminium" class="block py-2 text-white/70">Aluminium Cutting and Milling</a></li>
+                                <li><a href="/src/html/machineDataIndo.html#Bandsaw" class="block py-2 text-white/70">Bandsaw Machine</a></li>
+                                <li><a href="/src/html/machineDataIndo.html#ManualCut" class="block py-2 text-white/70">Manual Cut</a></li>
+                                <li><a href="/src/html/machineDataIndo.html#Milling" class="block py-2 text-white/70">Milling</a></li>
+                                <li><a href="/src/html/machineDataIndo.html#CNCMachining" class="block py-2 text-white/70">CNC Machining</a></li>
+                                <li><a href="/src/html/machineDataIndo.html#Surface" class="block py-2 text-white/70">Surface Grinding</a></li>
+                            </ul>
+                        </li>
+                    </ul>
+                </li>
+
+                <li><a class="py-3 px-4 w-full block bg-[#132a47]/0 hover:bg-[#132a47] m:text-base text-sm" href="" data-i18n="nav_events_news">Events & News</a></li>
+                <li><a class="py-3 px-4 w-full block bg-[#132a47]/0 hover:bg-[#132a47] m:text-base text-sm"
+                        href="/src/html/contact.html" data-i18n="nav_contact">Contact</a></li>
+                        
+                <!-- Language mobile nav -->
+                <li class="dropdown-group hover:bg-[#132a47] duration-100 border-t border-white/10">
+                    <a class="py-3 px-4 w-full block flex justify-between items-center cursor-pointer dropdown-toggle">
+                        <div class="flex items-center space-x-2">
+                            <i class="fa-solid fa-globe"></i>
+                            <span>Language: <span id="mobile-current-lang-display" class="uppercase font-medium">EN</span></span>
+                        </div>
+                        <span class="angle-up inline"><i class="fa-solid fa-angle-up"></i></span>
+                        <span class="angle-down hidden"><i class="fa-solid fa-angle-down"></i></span>
+                    </a>
+                    <ul class="dropdown-content overflow-hidden max-h-0 transition-all duration-300">
+                        <li><button onclick="setLanguage('ms');" class="py-3 pr-4 pl-10 hover:pl-14 duration-200 w-full flex items-center space-x-3 block text-white/80 m:text-base text-sm"><img src="https://upload.wikimedia.org/wikipedia/commons/6/66/Flag_of_Malaysia.svg" class="w-5 h-[14px] object-cover rounded-sm border border-white/20"> <span class="whitespace-nowrap">BAHASA MALAYSIA</span></button></li>
+                        <li><button onclick="setLanguage('en');" class="py-3 pr-4 pl-10 hover:pl-14 duration-200 w-full flex items-center space-x-3 block text-white/80 m:text-base text-sm"><img src="https://upload.wikimedia.org/wikipedia/en/a/ae/Flag_of_the_United_Kingdom.svg" class="w-5 h-[14px] object-cover rounded-sm border border-white/20"> <span>ENGLISH</span></button></li>
+                        <li><button onclick="setLanguage('zh');" class="py-3 pr-4 pl-10 hover:pl-14 duration-200 w-full flex items-center space-x-3 block text-white/80 m:text-base text-sm"><img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Flag_of_the_People%27s_Republic_of_China.svg" class="w-5 h-[14px] object-cover rounded-sm border border-white/20"> <span>CHINESE</span></button></li>
+                        <li><button onclick="setLanguage('ja');" class="py-3 pr-4 pl-10 hover:pl-14 duration-200 w-full flex items-center space-x-3 block text-white/80 m:text-base text-sm"><img src="https://upload.wikimedia.org/wikipedia/en/9/9e/Flag_of_Japan.svg" class="w-5 h-[14px] object-cover rounded-sm border border-white/20"> <span>JAPANESE</span></button></li>
+                        <li><button onclick="setLanguage('id');" class="py-3 pr-4 pl-10 hover:pl-14 duration-200 w-full flex items-center space-x-3 block text-white/80 m:text-base text-sm"><img src="https://upload.wikimedia.org/wikipedia/commons/9/9f/Flag_of_Indonesia.svg" class="w-5 h-[14px] object-cover rounded-sm border border-white/20"> <span>INDONESIA</span></button></li>
+                    </ul>
+                </li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Whats App Icon -->
+    <a href="https://wa.link/s20edj" target="_blank" class="fixed bottom-7 right-7 | z-50">
+        <img src="/assets/img/whatsapp-icon.png" alt="" class="w-10">
+    </a>
+
+
+    <!-- MyPU3 Access: kebijakan & ketentuan (isi diambil apa adanya dari dokumen resmi .docx) -->
+    <main class="mypu">
+    <section class="relative overflow-hidden mp-canvas sm:pt-32 pt-24 pb-14 lg:px-16 md:px-8 px-4">
+        <div class="mp-blob w-80 h-80 -top-16 -left-20" style="background:#8E7BFF"></div>
+        <div class="mp-blob w-80 h-80 top-10 right-0" style="background:#38BDF8"></div>
+        <div class="relative max-w-6xl mx-auto">
+            <a href="/src/html/mypu3.html" class="inline-flex items-center gap-2 text-sm font-semibold text-[#5B6CFF] hover:underline"><i class="fa-solid fa-arrow-left text-xs"></i> MyPU3 Access</a>
+            <div class="mt-5 flex items-center gap-5">
+                <img src="/assets/img/mypu3-logo.png" alt="MyPU3 logo" class="w-16 md:w-20 h-auto drop-shadow-lg">
+                <div>
+                    <h1 class="text-3xl md:text-5xl font-extrabold tracking-tight">Terms &amp; <span class="mp-text-grad">Policies</span></h1>
+                    <p class="mt-2 mp-muted">How MyPU3 Access handles your data and the service standards we commit to.</p>
+                </div>
+            </div>
+            <div class="mt-8 flex flex-wrap gap-3">
+                <a href="#privacy-policy" class="inline-flex items-center gap-2 bg-white rounded-full px-4 py-2 text-sm font-semibold shadow-sm hover:shadow-md"><span class="w-6 h-6 rounded-full mp-grad text-white flex items-center justify-center text-[10px]"><i class="fa-solid fa-user-lock"></i></span>Privacy Policy</a>
+                <a href="#information-security-policy" class="inline-flex items-center gap-2 bg-white rounded-full px-4 py-2 text-sm font-semibold shadow-sm hover:shadow-md"><span class="w-6 h-6 rounded-full mp-sky text-white flex items-center justify-center text-[10px]"><i class="fa-solid fa-shield-halved"></i></span>Information Security Policy</a>
+                <a href="#service-level-agreement" class="inline-flex items-center gap-2 bg-white rounded-full px-4 py-2 text-sm font-semibold shadow-sm hover:shadow-md"><span class="w-6 h-6 rounded-full mp-mint text-white flex items-center justify-center text-[10px]"><i class="fa-solid fa-handshake"></i></span>Service Level Agreement</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="pb-20 lg:px-16 md:px-8 px-4 mp-canvas">
+        <div class="max-w-6xl mx-auto flex lg:flex-row flex-col gap-8">
+            <aside class="hidden lg:block w-72 shrink-0">
+                <nav class="sticky top-24 bg-white rounded-[24px] p-3 shadow-[0_10px_30px_rgba(91,108,255,.08)] text-[#1B2559]">
+                    <p class="px-4 pt-2 pb-3 text-xs font-bold tracking-[0.15em] mp-muted uppercase">On this page</p>
+                    <a href="#privacy-policy" class="toc-link flex items-center gap-3 rounded-2xl px-4 py-3 text-sm font-semibold hover:bg-[#F5F7FF]">
+                        <i class="fa-solid fa-user-lock w-4 text-center"></i>Privacy Policy</a>
+                    <a href="#information-security-policy" class="toc-link flex items-center gap-3 rounded-2xl px-4 py-3 text-sm font-semibold hover:bg-[#F5F7FF]">
+                        <i class="fa-solid fa-shield-halved w-4 text-center"></i>Information Security Policy</a>
+                    <a href="#service-level-agreement" class="toc-link flex items-center gap-3 rounded-2xl px-4 py-3 text-sm font-semibold hover:bg-[#F5F7FF]">
+                        <i class="fa-solid fa-handshake w-4 text-center"></i>Service Level Agreement</a>
+                </nav>
+            </aside>
+            <div class="flex-1 min-w-0 space-y-8">
+            <article id="privacy-policy" class="scroll-mt-24 bg-white rounded-[28px] shadow-[0_10px_30px_rgba(91,108,255,.08)] p-6 md:p-10">
+                <div class="flex items-start gap-4 pb-6 mb-2 border-b border-[#EFF1FF]">
+                    <div class="mp-chip mp-grad shrink-0"><i class="fa-solid fa-user-lock"></i></div>
+                    <div>
+                        <h2 class="text-2xl md:text-3xl font-extrabold">Privacy Policy</h2>
+                        <p class="mt-1 text-sm mp-muted">What personal data we collect, how we use it and your rights.</p>
+                    </div>
+                </div>
+                <div class="legal text-[15px] text-[#4A5578]">
+<h3>Introduction</h3>
+<p>PHH Housing is a cloud-based smart community and property management platform operated by PHH 1 (M) Sdn. Bhd., designed to help property management teams, residents, security personnel and authorised users manage community-related services through PHH Housing mobile applications and web-based services.</p>
+<p>PHH Housing provides features including resident account management, visitor registration, visitor QR passes, community updates, billing and payments, facility bookings, events, emergency assistance, security management and rewards.</p>
+<p>This Privacy Policy applies to the PHH Housing website, mobile applications, web portals and other related services, communications and platforms operated in connection with PHH Housing.</p>
+<h3>Consent</h3>
+<p>By accessing or using PHH Housing services, you acknowledge and consent to the collection, use, processing, storage and disclosure of your personal information in accordance with this Privacy Policy and applicable laws.</p>
+<p>Where consent is required, you may withdraw your consent subject to applicable legal, regulatory or contractual restrictions.</p>
+<p>We may revise this Privacy Policy from time to time. Any material changes may be communicated through the PHH Housing application, website or other appropriate communication channels.</p>
+<p>Continued use of the PHH Housing services following any update to this Privacy Policy constitutes acceptance of the revised policy, where permitted by applicable law.</p>
+<h3>About Personal Information</h3>
+<p>Personal information refers to any information that relates directly or indirectly to an identifiable individual, including information that may be used to identify, contact or distinguish that individual.</p>
+<p>This may include information such as names, telephone numbers, email addresses, residential information, visitor details, identification information, account information and other information provided while using PHH Housing.</p>
+<p>Sensitive personal information refers to categories of information that may require additional protection under applicable data protection laws.</p>
+<p>This Privacy Policy applies to personal information relating to natural persons or individuals.</p>
+<h3>Who Collects and Processes Data Collected</h3>
+<p>PHH Housing operates PHH Housing in accordance with applicable Malaysian personal data protection requirements, including the Personal Data Protection Act 2010 and applicable amendments.</p>
+<p>PHH Housing may operate in the following capacities:</p>
+<p><strong>PHH Housing</strong><strong> </strong><strong>as Data Controller:</strong> PHH Housing may act as the Data Controller for personal information collected directly from individuals who register for, communicate with or use PHH Housing services. This may include information collected through the PHH Housing website, mobile application, customer support channels, enquiries and other official communication channels.</p>
+<p><strong>PHH Housing</strong><strong> as Data Processor:</strong> Where property management companies, joint management bodies, management corporations, residential communities or other organisations use PHH Housing to manage information relating to their residents, visitors, security operations or other authorised users, the relevant organisation may act as the Data Controller while PHH Housing processes the information on its behalf and according to its instructions.</p>
+<p>Customers and authorised administrators may create and manage users with different access privileges, including residents, administrators, management personnel and security users.</p>
+<p>Depending on the permissions provided, authorised users may add, modify, manage or remove information stored within PHH Housing.</p>
+<p>Where information is entered into PHH Housing by a customer or authorised user, that customer or user is responsible for ensuring that the collection and use of such information is lawful and that any necessary consent or authority has been obtained.</p>
+<p>PHH Housing processes customer-controlled information only for the provision, operation and support of PHH Housing services and in accordance with applicable instructions and legal requirements.</p>
+<h3>Information We Collect</h3>
+<p>PHH Housing collects information that is reasonably required to provide and operate its mobile application, web services and related community management functions.</p>
+<p>This may include:</p>
+<ul>
+<li>Contact and account information such as your name, telephone number, email address, residential unit information and other details provided during registration or account management.</li>
+<li>Information provided when communicating with PHH Housing, access property management personnel or customer support.</li>
+<li>Resident profile information and account access details.</li>
+<li>Visitor information provided during visitor registration or pre-registration, including visitor name, vehicle information, visit details, host information and other information required for visitor access.</li>
+<li>Optional identification information provided for visitor or event guest verification, where applicable.</li>
+<li>Visitor QR pass information and visitor access records.</li>
+<li>Event information including event details, host information, invitations, guest registrations and attendance-related information.</li>
+<li>Facility booking information including facility selected, booking dates, booking times and booking status.</li>
+<li>Billing information including invoices, charges, amounts due, payment status and payment references.</li>
+<li>Payment-related information required to facilitate transactions. Where payment cards or financial credentials are processed by third-party payment providers, PHH Housing may not directly store the full payment card details.</li>
+<li>Community information including announcements, notices, messages and related interactions.</li>
+<li>Emergency and panic alert information generated when emergency functions are used.</li>
+<li>Security-related information including visitor logs, access records, security responses, attendance status and other records required for community security operations.</li>
+<li>Images or information submitted through visitor or security-related functions where such functions require them.</li>
+<li>Rewards information including available rewards, benefits, redemptions, reward activity and related records.</li>
+<li>Device and technical information such as device type, operating system, application version, IP address, browser information and system logs.</li>
+<li>Push notification information, including device registration identifiers required to deliver notifications.</li>
+<li>Information about application usage and interactions used to maintain, support and improve PHH Housing services.</li>
+<li>Complaint, enquiry, feedback and customer support information.</li>
+<li>Information provided through authorised property management companies, management bodies, security teams or other organisations using PHH Housing.</li>
+</ul>
+<h3>How We Use Your Data</h3>
+<p>PHH Housing may collect and use personal information for purposes including:</p>
+<ul>
+<li>Creating and administering PHH Housing user accounts.</li>
+<li>Authenticating and verifying users.</li>
+<li>Managing resident profiles and access permissions.</li>
+<li>Processing visitor registrations and pre-registrations.</li>
+<li>Generating and validating visitor QR passes.</li>
+<li>Managing visitor entry, exit and security records.</li>
+<li>Managing events, invitations and guest registrations.</li>
+<li>Managing facility availability and bookings.</li>
+<li>Providing billing information and facilitating payments.</li>
+<li>Managing community announcements and communications.</li>
+<li>Sending relevant push notifications and service messages.</li>
+<li>Managing emergency and panic alerts.</li>
+<li>Supporting security personnel in responding to visitor, access and emergency-related matters.</li>
+<li>Providing and managing PHH Housing Rewards, benefits and related services.</li>
+<li>Responding to enquiries, complaints, feedback and support requests.</li>
+<li>Maintaining communication with users, customers, management teams and authorised representatives.</li>
+<li>Managing and maintaining PHH Housing services.</li>
+<li>Troubleshooting technical issues and improving application performance.</li>
+<li>Preventing misuse, unauthorised access, fraudulent activity and security incidents.</li>
+<li>Generating aggregated, statistical or anonymised reports that do not directly identify individuals.</li>
+<li>Maintaining administrative, operational, security and legal records.</li>
+<li>Investigating and responding to claims, disputes or complaints involving PHH Housing or PHH1 (M) Sdn. Bhd.</li>
+<li>Conducting internal auditing, data analysis, system monitoring and service improvement activities.</li>
+<li>Complying with applicable legal, regulatory and contractual obligations.</li>
+<li>Carrying out other lawful purposes reasonably connected with the operation of PHH Housing.</li>
+</ul>
+<h3>AI &amp; Automated Data Processing</h3>
+<p>PHH Housing may use automated technologies or system-based processing where required to support application functions, service administration, security monitoring, notifications, document processing, customer support or operational efficiency.</p>
+<p>Where automated or AI-assisted tools are introduced into PHH Housing services, personal information will be processed in accordance with this Privacy Policy and applicable data protection requirements.</p>
+<p>PHH Housing will not use automated processing to make significant decisions concerning individuals without appropriate safeguards where such safeguards are required by law.</p>
+<h3>Data Disclosure</h3>
+<p>PHH Housing may disclose relevant information to third parties where reasonably required for the provision, operation, security or administration of PHH Housing services.</p>
+<p>Such parties may include:</p>
+<ul>
+<li>Property management companies.</li>
+<li>Joint management bodies or management corporations.</li>
+<li>Authorised community administrators.</li>
+<li>Security personnel and authorised security service providers.</li>
+<li>Payment service providers and transaction processors.</li>
+<li>Cloud hosting and information technology service providers.</li>
+<li>Communication and push notification service providers.</li>
+<li>Customer support service providers.</li>
+<li>Professional advisers, auditors and consultants.</li>
+<li>Contractors, subcontractors and authorised service providers.</li>
+<li>Government agencies or regulatory authorities.</li>
+<li>Law enforcement agencies where disclosure is legally required.</li>
+<li>Other parties where the individual has provided consent or where disclosure is otherwise permitted or required by law.</li>
+</ul>
+<p>PHH Housing may use third-party data processors to host, store, manage or process information on its behalf.</p>
+<p>These service providers may support functions such as application hosting, database services, payment processing, notification delivery, technical support, application monitoring and analytics.</p>
+<p>PHH Housing does not sell personal information to third parties for unrelated marketing purposes.</p>
+<p>Where information is shared with a service provider, the information should only be used for the purpose for which it was provided and subject to appropriate confidentiality and security requirements.</p>
+<h3>Data Security</h3>
+<p>PHH Housing takes reasonable administrative, organisational, physical and technical measures to protect personal information processed through PHH Housing.</p>
+<p>These measures are intended to protect information against accidental or unlawful destruction, loss, alteration, misuse, unauthorised disclosure or unauthorised access.</p>
+<p>Security measures may include access controls, authentication controls, password protection, encryption, secure communication protocols, database protection, system monitoring and other technical safeguards appropriate to the nature of the information processed.</p>
+<p>Where applicable, secure technologies may be used to protect information transmitted between users, PHH Housing systems and authorised service providers.</p>
+<p>However, no method of transmission over the internet or electronic storage system can be guaranteed to be completely secure.</p>
+<p>Users are also responsible for protecting their account credentials, passwords and devices from unauthorised access.</p>
+<p>Where a personal data breach occurs, PHH Housing will take appropriate action and provide notifications to affected parties or relevant authorities where required by applicable law.</p>
+<h3>Data Retention</h3>
+<p>PHH Housing will retain personal information for as long as reasonably required to provide PHH Housing services and fulfil the purposes described in this Privacy Policy.</p>
+<p>Where PHH Housing processes information on behalf of a property management company, management body or other customer, the retention of such information may also be governed by the instructions or retention requirements of that customer.</p>
+<p>Personal information may also be retained where required to:</p>
+<ul>
+<li>Comply with legal or regulatory obligations.</li>
+<li>Maintain operational, financial or security records.</li>
+<li>Resolve disputes.</li>
+<li>Investigate complaints.</li>
+<li>Enforce agreements.</li>
+<li>Protect legitimate business interests.</li>
+</ul>
+<p>Where information is no longer required, it may be securely deleted, anonymised or otherwise handled in accordance with applicable requirements.</p>
+<h3>International Transfer of Information Collected</h3>
+<p>PHH Housing operates from Malaysia and may use information technology, cloud hosting, communications and other service providers located in Malaysia or other countries.</p>
+<p>As a result, information collected through PHH Housing may be stored or processed in countries where PHH Housing, its affiliates or authorised service providers operate or maintain infrastructure.</p>
+<p>Where personal information is transferred outside Malaysia, PHH Housing will take reasonable measures to ensure that the information continues to receive an appropriate level of protection in accordance with applicable data protection laws.</p>
+<p>PHH Housing may require service providers processing information on its behalf to maintain appropriate technical, organisational and contractual safeguards.</p>
+<p>Where applicable, cross-border transfers of personal information will be carried out in accordance with relevant legal requirements.</p>
+<p>By using PHH Housing and providing information through the application or related services, you acknowledge that such information may be processed or stored outside Malaysia where required for the operation of the service and where permitted by law.</p>
+<h3>Your Rights &amp; Obligations</h3>
+<h3>Right to Access, Correction, Deletion, Data Portability</h3>
+<p>Subject to applicable law, individuals may request access to personal information held about them and may request that inaccurate or incomplete information be corrected or updated.</p>
+<p>Where permitted by law, individuals may also request deletion of their personal information or exercise other applicable data protection rights.</p>
+<p>Requests should include sufficient information to allow PHH Housing or PHH Housing to identify the individual and understand the nature of the request.</p>
+<p>PHH Housing will make reasonable efforts to respond to valid requests within the period required by applicable law.</p>
+<p>PHH Housing may require verification of identity before processing certain requests.</p>
+<p>Access to information may be restricted where permitted by law, including where disclosure would affect the rights or privacy of another individual, reveal confidential information or conflict with legal or regulatory requirements.</p>
+<p>Where PHH Housing processes information on behalf of a property management company, management body or other customer, requests relating to information controlled by that organisation may need to be submitted directly to the relevant organisation.</p>
+<h3>Restriction of Processing, Object to Processing &amp; Withdraw Consent</h3>
+<p>Where applicable under law, users may request that certain processing activities be restricted or may object to the processing of their personal information on legitimate grounds.</p>
+<p>Where processing is based on consent, users may withdraw that consent subject to applicable legal, regulatory or contractual restrictions.</p>
+<p>Withdrawal of consent may affect the ability to provide certain PHH Housing services where the information is necessary for those services.</p>
+<p>Users who believe that their privacy rights have been violated may contact PHH Housing or the relevant property management organisation responsible for the information.</p>
+<p>Where appropriate, individuals may also lodge a complaint with the relevant data protection authority.</p>
+<p>Where personal information forms part of data controlled by a PHH Housing customer, management body or other organisation, that organisation may remain responsible for responding to requests concerning such information.</p>
+<h3>Incomplete Personal Information</h3>
+<p>Certain information requested through PHH Housing may be required to register accounts, verify users, manage visitors, process facility bookings, manage events, provide security services or perform other application functions.</p>
+<p>Mandatory fields will normally be identified where applicable.</p>
+<p>If required information is not provided, PHH Housing may be unable to complete the relevant registration, request, booking, visitor access, transaction or other service.</p>
+<h3>Your Obligations</h3>
+<p>Users must provide accurate, complete and up-to-date information when using PHH Housing.</p>
+<p>Users are responsible for updating information where it becomes inaccurate, incomplete or outdated.</p>
+<p>Users must also ensure that they are authorised to provide information relating to another individual.</p>
+<p>Where a user provides personal information relating to a visitor, guest, family member, representative or other third party, the user confirms that they have obtained the necessary consent, authority or other lawful basis to provide that information for the intended purpose.</p>
+<p>Users must not misuse PHH Housing services or provide false, misleading or unauthorised information.</p>
+<p>Users are responsible for protecting their account credentials and should notify PHH Housing or the relevant administrator where unauthorised account access is suspected.</p>
+<h3>Protection of Minors</h3>
+<p>As a general rule, children and persons under the age of 18 should not provide personal information through PHH Housing without appropriate parental, guardian or authorised adult consent where such consent is required.</p>
+<p>PHH Housing does not intentionally solicit personal information from children for unrelated purposes.</p>
+<p>Where information relating to a minor is entered into PHH Housing by a parent, guardian, resident, administrator or other authorised person, that person is responsible for ensuring that the information is provided lawfully and with any required authority or consent.</p>
+<h3>How to Contact Us</h3>
+<h3>Data Protection and Privacy Enquiries</h3>
+<p>Phh1 (M) Sdn. Bhd. maintains responsibility for overseeing privacy and data protection matters relating to PHH Housing.</p>
+<p>For questions, concerns or requests relating to personal information processed through PHH Housing, please contact us.</p>
+<p><strong>Phh1</strong><strong> (M) </strong><strong>Sdn</strong><strong>. Bhd.</strong>_____________________,_____________________,_____________________,Selangor, Malaysia.<strong>Te</strong><strong>l: ___________________</strong><strong>Email:</strong> _____________________</p>
+<p><strong>Last Updated:</strong> September 2026</p>
+
+                </div>
+            </article>
+            <article id="information-security-policy" class="scroll-mt-24 bg-white rounded-[28px] shadow-[0_10px_30px_rgba(91,108,255,.08)] p-6 md:p-10">
+                <div class="flex items-start gap-4 pb-6 mb-2 border-b border-[#EFF1FF]">
+                    <div class="mp-chip mp-sky shrink-0"><i class="fa-solid fa-shield-halved"></i></div>
+                    <div>
+                        <h2 class="text-2xl md:text-3xl font-extrabold">Information Security Policy</h2>
+                        <p class="mt-1 text-sm mp-muted">How information is protected across the platform.</p>
+                    </div>
+                </div>
+                <div class="legal text-[15px] text-[#4A5578]">
+<p>PHH Housing recognizes that information security is essential to providing reliable and secure community management services. We are committed to ensuring that information related to residents, visitors, property management, security operations, billing, facilities, events and other PHH Housing services is handled appropriately and protected through secure and responsible management practices.</p>
+<h3>PHH Housing Information Security Basic Policy</h3>
+<p>PHH Housing, operated by Phh1 (M) Sdn. Bhd., is committed to maintaining appropriate information security measures for the safe and reliable use of its mobile applications, web services and related platforms.</p>
+<p>We work to reduce the risk of unauthorized access, data loss, misuse, disclosure and other security incidents through administrative, technical, operational and physical security measures.</p>
+<h3>Scope of Application</h3>
+<p>This policy applies to all information handled through PHH Housing, including digital records, system data, user information, operational information and other information processed through the platform.</p>
+<p>Where third-party service providers process or manage PHH Housing information, they are expected to maintain appropriate security and confidentiality standards in accordance with applicable requirements.</p>
+<h3>Information Security System</h3>
+<p>PHH Housing maintains an information security management approach designed to protect information processed through the platform.</p>
+<p>PHH Housing establishes appropriate internal procedures, responsibilities and access controls to ensure that information is handled only by authorized personnel and used for legitimate business and operational purposes.</p>
+<h3>Compliance with Laws and Regulations</h3>
+<p>PHH Housing operates in accordance with applicable laws, regulations, contractual obligations and personal data protection requirements relating to information security and privacy.</p>
+<p>This includes applicable requirements under the Personal Data Protection Act 2010 and its relevant amendments, together with other legal or regulatory obligations that may apply to PHH Housing services.</p>
+<h3>Information Security Standards and Controls</h3>
+<p>PHH Housing applies appropriate security controls to protect information processed through its applications and related services.</p>
+<p>These measures may include secure communication protocols, SSL/TLS encryption, access controls, authentication mechanisms, password protection, database security, system monitoring and other technical safeguards appropriate to the services provided.</p>
+<p>Where relevant, PHH Housing also follows established information security practices and conducts security assessments or testing to identify and address potential vulnerabilities.</p>
+<h3>Information Asset Management</h3>
+<p>PHH Housing manages information assets based on three core information security principles:</p>
+<ul>
+<li>Confidentiality: Ensuring that information is accessible only to authorized users, personnel and approved parties.</li>
+<li>Integrity: Protecting information from unauthorized modification and maintaining the accuracy and completeness of data.</li>
+<li>Availability: Maintaining reasonable availability of information and services for authorized users when required.</li>
+</ul>
+<h3>Prevention and Response</h3>
+<p>PHH Housing implements preventive security measures designed to reduce the risk of unauthorized access, misuse, data loss, cyber threats and other security incidents.</p>
+<p>Where an information security incident occurs, appropriate investigation, containment, recovery and response procedures will be followed.</p>
+<p>Where required by applicable law, affected parties or relevant authorities may also be notified.</p>
+<h3>Access Control and Authentication</h3>
+<p>Access to PHH Housing systems and information is controlled based on user roles, permissions and operational requirements.</p>
+<p>Different levels of access may be provided to residents, property management personnel, administrators, security personnel and other authorized users.</p>
+<p>Users are responsible for maintaining the confidentiality of their login credentials and should immediately report any suspected unauthorized access or misuse of their account.</p>
+<h3>Data Protection and Secure Handling</h3>
+<p>Personal and operational information processed through PHH Housing is handled using appropriate safeguards throughout its collection, use, storage, transmission and disposal.</p>
+<p>Where third-party technology, cloud hosting, payment, notification or other service providers are used, reasonable measures are taken to ensure that relevant information is processed securely and only for authorized purposes.</p>
+<h3>Information Security Education</h3>
+<p>Personnel involved in operating, supporting or managing PHH Housing are expected to understand and follow relevant information security, privacy and data protection requirements.</p>
+<p>Appropriate awareness and guidance may be provided to help personnel identify security risks, handle information responsibly and respond appropriately to potential incidents.</p>
+<h3>Third-Party Security</h3>
+<p>Third-party service providers, contractors and technology partners that process PHH Housing information are expected to implement appropriate technical and organizational security measures.</p>
+<p>Access to information by third parties should be limited to what is necessary for the provision of their services and subject to applicable confidentiality and security requirements.</p>
+<h3>Continuous Improvement</h3>
+<p>PHH Housing information security policies, procedures and security measures are reviewed periodically and may be updated where necessary.</p>
+<p>We continuously seek to improve our security practices based on changes in technology, operational requirements, emerging threats, legal requirements and industry practices.</p>
+<p>Our goal is to maintain the confidentiality, integrity and availability of information while providing a secure and reliable PHH Housing service.</p>
+
+                </div>
+            </article>
+            <article id="service-level-agreement" class="scroll-mt-24 bg-white rounded-[28px] shadow-[0_10px_30px_rgba(91,108,255,.08)] p-6 md:p-10">
+                <div class="flex items-start gap-4 pb-6 mb-2 border-b border-[#EFF1FF]">
+                    <div class="mp-chip mp-mint shrink-0"><i class="fa-solid fa-handshake"></i></div>
+                    <div>
+                        <h2 class="text-2xl md:text-3xl font-extrabold">Service Level Agreement</h2>
+                        <p class="mt-1 text-sm mp-muted">Support hours, response times and service availability.</p>
+                    </div>
+                </div>
+                <div class="legal text-[15px] text-[#4A5578]">
+<p>This Service Level Agreement (&quot;SLA&quot; or &quot;Agreement&quot;) is between Phh1 (M) Sdn. Bhd., as the service provider of Phh Housing, and the Customer for the provision of Phh Housing software and related IT services.</p>
+<p>This Agreement applies to Phh Housing subscriptions and services provided to property management companies, management bodies, residential communities and other authorised customers.</p>
+<p>The Agreement remains valid until superseded by a revised version and defines the service availability, support responsibilities, response commitments and service standards applicable to Phh Housing.</p>
+<h3>1. The Objectives</h3>
+<p>The objectives of this Agreement are to:</p>
+<ul>
+<li>Provide a clear reference regarding service ownership, accountability and responsibilities.</li>
+<li>Define the level of support provided for Phh Housing.</li>
+<li>Establish expected response times for reported issues.</li>
+<li>Define service availability commitments.</li>
+<li>Ensure that both Phh Housing and the Customer have a common understanding of the support and service standards provided.</li>
+</ul>
+<h3>2. Effective Period</h3>
+<p>This Agreement becomes effective from the commencement date of the applicable Phh Housing subscription or service agreement.</p>
+<p>The SLA remains valid throughout the active subscription or service period, subject to the applicable subscription fees or service charges being confirmed as paid to Phh Housing.</p>
+<p>Where the Phh Housing subscription or service is renewed, this SLA will continue to apply unless replaced by an updated version or another written agreement.</p>
+<h3>3. Support Terms</h3>
+<p>Phh Housing support operating hours are based on Malaysia Time (UTC +8):</p>
+<ul>
+<li><strong>Monday–Friday:</strong> 9:00 AM – 10:00 PM</li>
+<li><strong>Saturday–Sunday:</strong> 12:00 PM – 8:00 PM</li>
+</ul>
+<p>Support requests submitted outside the stated operating hours will be attended to during the next applicable support period, except where other arrangements have been agreed with the Customer.</p>
+<h3>4. Service Availability (Uptime)</h3>
+<p>Phh Housing aims to maintain <strong>99% Service Availability</strong> during each calendar year.</p>
+<p>Service Availability is calculated as:</p>
+<p><strong>(Total Service Time − Unplanned Outage − Planned Maintenance) ÷ (Total Service Time − Planned Maintenance) × 100%</strong></p>
+<p>Planned maintenance periods may include:</p>
+<ul>
+<li>Up to four hours of weekly maintenance.</li>
+<li>Up to four hours of monthly maintenance.</li>
+<li>Up to four hours of quarterly maintenance.</li>
+</ul>
+<p>Where possible, maintenance will be scheduled during periods expected to have minimal impact on Phh Housing users.</p>
+<p>Phh Housing will provide reasonable advance notice of significant scheduled maintenance or changes to planned maintenance periods.</p>
+<p>Where maintenance exceeds the allocated planned maintenance period, the additional time may be considered an unplanned outage for SLA measurement purposes.</p>
+<p>Unused planned maintenance time will not be carried forward or used to offset future outages.</p>
+<h3>5. Feature Release and Service Update Process</h3>
+<p>Phh Housing may periodically introduce new features, enhancements, bug fixes, security updates and service improvements.</p>
+<p>Updates may include improvements relating to:</p>
+<ul>
+<li>Visitor management.</li>
+<li>Resident account functions.</li>
+<li>Facility booking.</li>
+<li>Billing and payment-related services.</li>
+<li>Community announcements.</li>
+<li>Events and invitations.</li>
+<li>Emergency and panic functions.</li>
+<li>Security management.</li>
+<li>Notifications.</li>
+<li>Rewards.</li>
+<li>Application performance and security.</li>
+</ul>
+<p>Major feature releases may be introduced periodically, while smaller service updates, fixes and improvements may be deployed more frequently.</p>
+<p>Phh Housing reserves the right to adjust the frequency and schedule of releases according to technical, operational, security and business requirements.</p>
+<h3>6. Case Submittal and Reporting</h3>
+<p>Customers may submit service or support cases using the communication methods described in Section 9 – Service Reachability.</p>
+<p>Each reported case may be recorded and assigned a reference or case number for tracking purposes.</p>
+<p>Phh Housing will review and respond to reported cases according to the severity of the issue and its impact on the Customer&#x27;s business or community operations.</p>
+<p>Resolution may include:</p>
+<ul>
+<li>Technical fixes.</li>
+<li>Configuration changes.</li>
+<li>Workarounds.</li>
+<li>Guidance or instructions.</li>
+<li>Information or clarification.</li>
+<li>Application updates.</li>
+<li>Other reasonable corrective actions.</li>
+</ul>
+<p>The Customer is expected to provide sufficient information, screenshots, logs or other relevant details where required to assist Phh Housing in investigating the reported issue.</p>
+<h3>7. Service Management</h3>
+<h3>Tier 1 Support – Customer Care and General Operations</h3>
+<p>Tier 1 applies to non-critical issues and general enquiries relating to Phh Housing configuration, account usage and application functionality.</p>
+<p>Examples may include:</p>
+<ul>
+<li>General application enquiries.</li>
+<li>User account questions.</li>
+<li>Guidance on Phh Housing features.</li>
+<li>Basic configuration assistance.</li>
+<li>Non-critical user interface issues.</li>
+</ul>
+<p><strong>Response commitment:</strong> Within 24 hours during support operating hours.</p>
+<p>Customers should respond promptly to requests for additional information.</p>
+<p>Escalation may be requested where appropriate.</p>
+<h3>Tier 2 Support</h3>
+<p>Tier 2 applies to issues affecting normal operations where the service remains available or a reasonable workaround exists.</p>
+<p>Examples may include:</p>
+<ul>
+<li>Certain application functions not operating as expected.</li>
+<li>Non-critical visitor management issues.</li>
+<li>Facility booking or event-related issues.</li>
+<li>Notification problems affecting some users.</li>
+<li>Billing or administrative functions experiencing delays.</li>
+<li>Other operational issues that do not stop critical services.</li>
+</ul>
+<p><strong>Response commitment:</strong> Within 6 hours during support operating hours.</p>
+<p>Phh Housing will investigate the issue, provide available workarounds and, where necessary, add required fixes or improvements to the development queue.</p>
+<p>Customers must respond promptly to information requests and implement recommended solutions where reasonably required.</p>
+<p>Escalation may be requested where appropriate.</p>
+<h3>Tier 3 Support</h3>
+<p>Tier 3 applies to critical issues that significantly affect Phh Housing operations or prevent essential business or community functions from operating normally.</p>
+<p>Examples may include:</p>
+<ul>
+<li>Major platform outage.</li>
+<li>Critical access or authentication failure affecting multiple users.</li>
+<li>Serious visitor management disruption.</li>
+<li>Major security-related system issue.</li>
+<li>Critical system failure with significant operational impact.</li>
+</ul>
+<p><strong>Response commitment:</strong> Within 4 hours during support operating hours.</p>
+<p>Phh Housing will prioritise investigation of Tier 3 issues and work toward restoring normal service as soon as reasonably possible.</p>
+<p>Status updates may be provided while the issue remains under investigation.</p>
+<p>Where a permanent fix cannot immediately be provided, Phh Housing may provide a temporary workaround pending a future application or system update.</p>
+<p>Customers should remain accessible and provide requested information promptly while a critical case is being investigated.</p>
+<h3>8. Service Measurement</h3>
+<p>Phh Housing SLA performance will be measured according to the following service levels:</p>
+<ul>
+<li><strong>Tier 1:</strong> Target response or resolution within 24 hours. SLA breach occurs after 24 hours where no appropriate response has been provided.</li>
+<li><strong>Tier 2:</strong> Target response or resolution within 6 hours. SLA breach occurs after 6 hours or where no reasonable resolution timeline has been communicated within 7 days.</li>
+<li><strong>Tier 3:</strong> Target response or resolution within 4 hours. SLA breach occurs after 4 hours or where no reasonable resolution timeline has been communicated within 1 day.</li>
+<li><strong>Service Availability:</strong> SLA breach occurs where annual Phh Housing Service Availability falls below 99%, subject to exclusions under this Agreement.</li>
+</ul>
+<p>Response time refers to the time taken for Phh Housing to acknowledge and begin handling a valid support case.</p>
+<p>Resolution time may depend on the nature and complexity of the issue, availability of required information, third-party dependencies and whether an application or infrastructure update is required.</p>
+<h3>9. Service Reachability</h3>
+<p>Phh Housing support may be reached through the following methods:</p>
+<ul>
+<li><strong>Email:</strong> support@phh.com</li>
+<li><strong>Remote Support Session:</strong> Available where required and scheduled with the Customer.</li>
+<li><strong>Self-Service Guidance:</strong> Documentation, instructions or administrator guidance may be provided to authorised customer representatives.</li>
+</ul>
+<p>Where property management or community administrators provide first-level support to residents, issues requiring technical assistance may be escalated to Phh Housing Support.</p>
+<h3>10. Service Reporting</h3>
+<p>Where a Customer believes that an SLA commitment has not been met, the Customer should submit the relevant details to:</p>
+<p>Phh Housing<strong> Support</strong><strong>Email:</strong> support@phh.com<strong>Tel:</strong> +603 - 00000000</p>
+<p>The report should include sufficient information such as:</p>
+<ul>
+<li>Customer or property name.</li>
+<li>Date and time of incident.</li>
+<li>Description of the issue.</li>
+<li>Case or support reference number, where available.</li>
+<li>Screenshots or supporting evidence.</li>
+<li>Duration and impact of the incident.</li>
+</ul>
+<p>Phh Housing will review the submitted information and determine whether an SLA breach has occurred.</p>
+<h3>11. Service Level Credits</h3>
+<p>Service Level Credits apply only to eligible paid Phh Housing customers and are subject to confirmation by Phh Housing.</p>
+<p>For confirmed SLA breaches, excluding Service Availability breaches, a service credit equivalent to the agreed amount may be applied.</p>
+<p>Where annual Service Availability falls below the committed 99%, eligible customers may receive a credit of up to 10% of the applicable paid subscription amount for the relevant payment cycle, subject to review and the applicable service agreement.</p>
+<p>Approved Service Level Credits will normally be applied toward a future Phh Housing subscription or service payment and are not normally provided as cash refunds.</p>
+<p>Service Level Credits will not apply where an incident results from:</p>
+<ul>
+<li>Customer devices, networks or internet connections.</li>
+<li>Third-party systems outside Phh Housing’s reasonable control.</li>
+<li>Customer configuration or misuse.</li>
+<li>Scheduled maintenance.</li>
+<li>Force majeure events.</li>
+<li>Customer failure to provide information required to resolve the issue.</li>
+<li>Other exclusions agreed under the applicable customer agreement.</li>
+</ul>
+<h3>12. Changes to SLA</h3>
+<p>This SLA is a living document and may be reviewed or updated from time to time to improve Phh Housing service quality, support processes, security, operational efficiency or compliance with legal and regulatory requirements.</p>
+<p>Where material changes are made, Phh Housing may publish the revised SLA through the Phh Housing website or other appropriate communication channels.</p>
+<p>Customers may also be notified through email or other available communication methods where appropriate.</p>
+<p>The latest published version will supersede previous versions unless otherwise agreed in writing.</p>
+
+                </div>
+            </article>
+            </div>
+        </div>
+    </section>
+    </main>
+
+    <script>
+        // Sorot dokumen yang sedang dibaca di daftar isi
+        (function () {
+            var links = document.querySelectorAll('.toc-link');
+            var arts = document.querySelectorAll('main.mypu article[id]');
+            function update() {
+                var cur = arts[0].id;
+                arts.forEach(function (a) { if (a.getBoundingClientRect().top < 140) cur = a.id; });
+                links.forEach(function (l) { l.classList.toggle('active', l.getAttribute('href') === '#' + cur); });
+            }
+            window.addEventListener('scroll', update, { passive: true });
+            update();
+        })();
+    </script>
+
+    <!-- Footer Section -->
+    <footer
+        class=" lg:px-16 md:px-10 px-4 py-7 text-xs font-light text-white  bg-navBlue ">
+
+        <div class="flex md:flex-row flex-col justify-between items-end  space-x-10 ">
+            <!-- Malaysia left -->
+            <div class="md:w-[700px] w-full h-[120px]   relative border-b-[0.5px] md:border-white/80 border-white/0  flex justify-between items-end text-white font-light">
+                <div class="pb-5">
+                    <h4 class="text-sm mb-3" data-i18n="footer_headquarter"> HEADQUARTER</h4>
+                    <p class="font-semibold text-white">PHH METAL 1 SDN BHD <span
+                            class="text-[10px]  text-white/80 font-thin">
+                            (176257-T)</span></p>
+                    <p class=""><span class="font-semibold text-white">T</span> +60 3 8068 7000 | <span
+                            class="font-semibold text-white">E</span> sales@phh.com.my
+                        | <span class="font-semibold text-white">W</span> www.phh.com.my</p>
+                    <p>Wisma PHH, Jalan PPU 3, Taman Perindustrian Puchong Utama, 47100 Selangor, Malaysia.</p>
+                </div>
+                <div class="flex flex-col items-center ml-4 pt-5 md:h-[120px] h-[80px]">
+                    <img class="w-12" src="https://upload.wikimedia.org/wikipedia/commons/6/66/Flag_of_Malaysia.svg"
+                        alt="">
+                    <p class="text-xs font-light mt-1">MALAYSIA</p>
+                </div>
+            </div>
+
+            <!-- Malaysia 2 right -->
+            <div class="md:mt-0 mt-5  md:w-[700px] w-full md:h-[120px] h-[80px]  border-b-[0.5px]  border-white/80    flex justify-between items-end text-white font-light ">
+                <div class="pb-5">
+                    <p class="font-semibold text-white ">PROTECH TOOL AND DIE SDN BHD <span
+                            class="text-[10px] text-white/80 font-thin">(176257-T)</span>
+                    </p>
+                    <p><span class="font-semibold text-white">T</span> +60 3 5102 9505 | <span
+                            class="font-semibold text-white">E</span>
+                        info@phhmetal1.com
+                        | <span class="font-semibold text-white">W</span> www.protechdm.com.my</p>
+                    <p>No.7, Jalan Mandolin 33/5, Seksyen 33, 40400 Shah Alam, Selangor, Malaysia.</p>
+                </div>
+                <div class="flex flex-col items-center ml-4 md:h-[120px] h-[80px]  pt-5">
+                    <img class="w-12" src="https://upload.wikimedia.org/wikipedia/commons/6/66/Flag_of_Malaysia.svg"
+                        alt="">
+                    <p class="text-xs font-light mt-1">MALAYSIA</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="flex md:flex-row flex-col justify-between  md:space-x-10 space-x-0 ">
+            <!-- Indonesia -->
+            <div class="md:w-[700px] w-full relative pt-5 flex justify-between text-white">
+                <div class="">
+                    <p class="font-semibold text-white">PT PHH SPECIAL STEEL <span
+                            class="text-[10px] text-white/80 font-thin">(18835/BH 05
+                            09/VM/2011)</span></p>
+                    <p><span class="font-semibold text-white">T</span> +62 21 2808 5200 | <span
+                            class="font-semibold text-white">E</span>
+                        sales@phh.co.id
+                        | <span class="font-semibold text-white ">W</span> www.phh.co.id</p>
+                    <p>Blok F25-09J, Jl.Sungkai, Delta Silicon 3, Lippo Cikarang, Bekasi 17550, Indonesia.</p>
+                </div>
+                <div class="flex flex-col items-center ml-4">
+                    <img class="w-12"
+                        src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Flag_of_Indonesia.svg/800px-Flag_of_Indonesia.svg.png"
+                        alt="">
+                    <p class="text-xs font-light text-center mt-1">INDONESIA</p>
+                </div>
+            </div>
+                        <!-- Contact, copyright, ect -->
+            <div class="mt-5 md:w-[700px] w-full ">
+                <p class="font-semibold" data-i18n="footer_follow_us">Follow Us</p>
+                <div class="flex space-x-5 py-2  text-lg">
+                    <a href="https://www.instagram.com/phhmetal1sdnbhd/" target="_blank">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="https://www.facebook.com/profile.php?id=61553394089567" target="_blank">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="https://www.tiktok.com/@phhmetal1" target="_blank">
+                        <i class="fa-brands fa-tiktok"></i>
+                    </a>
+                    <a href="https://www.youtube.com/@MarketingPHH" target="_blank">
+                        <i class="fa-brands fa-youtube"></i>
+                    </a>
+                    <a href="https://www.linkedin.com/in/phh-metal-1-47537b317/" target="_blank">
+                        <i class="fa-brands fa-linkedin-in"></i>
+                    </a>
+                    <a href="https://wa.link/s20edj" target="_blank" class="">
+                        <i class="fa-brands fa-whatsapp"></i>
+                    </a>
+                </div>
+                <div class="flex justify-between items-center mt-2 text-white">
+                    <p class="text-xs tracking-wide" data-i18n="footer_copyright">© PHH Metal. All rights reserved 2023.</p>
+                    <div class="flex space-x-2">
+                        <button class="text-xs" data-i18n="footer_privacy_policy">Privacy Policy</button>
+                        <p>|</p>
+                        <button class="text-xs" data-i18n="footer_terms_of_use">Terms of Use</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    </footer>
+
+</body>
+
+</html>
