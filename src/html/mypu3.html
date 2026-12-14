@@ -41,9 +41,24 @@
         .mp-btn-ghost { color: #5B6CFF; background: #fff; box-shadow: 0 6px 16px rgba(27,37,89,.08); }
 
         /* Mockup HP */
-        .phone { width: 260px; height: 540px; border-radius: 42px; background: #1B2559; padding: 10px; box-shadow: 0 40px 80px rgba(27,37,89,.30); }
-        .phone-screen { width: 100%; height: 100%; border-radius: 33px; overflow: hidden; background: #F5F7FF; position: relative; }
-        .phone-notch { position: absolute; top: 8px; left: 50%; transform: translateX(-50%); width: 80px; height: 20px; border-radius: 9999px; background: #1B2559; z-index: 2; }
+        .phone { width: 268px; height: 580px; border-radius: 46px; background: #1B2559; padding: 9px; box-shadow: 0 40px 80px rgba(27,37,89,.30), inset 0 0 0 2px rgba(255,255,255,.08); flex-shrink: 0; }
+        .phone-screen { width: 100%; height: 100%; border-radius: 38px; overflow: hidden; background: #F9FAFE; display: flex; flex-direction: column; }
+        .phone-status { height: 28px; flex-shrink: 0; display: flex; align-items: center; justify-content: space-between; padding: 0 22px 0 26px; font-size: 11px; font-weight: 700; color: #1B2559; background: #F9FAFE; position: relative; }
+        .phone-status i { font-size: 9px; }
+        .phone-island { position: absolute; left: 50%; top: 6px; transform: translateX(-50%); width: 74px; height: 20px; border-radius: 9999px; background: #0B1022; }
+        .phone-img { display: block; width: 100%; height: auto; flex: 1; object-fit: cover; object-position: top; min-height: 0; }
+        .phone-sm { width: 236px; height: 512px; border-radius: 40px; padding: 8px; box-shadow: 0 24px 50px rgba(27,37,89,.18); }
+        .phone-sm .phone-screen { border-radius: 33px; }
+        .phone-sm .phone-status { height: 24px; font-size: 10px; padding: 0 18px 0 22px; }
+        .phone-sm .phone-island { width: 64px; height: 17px; top: 5px; }
+        .gallery { display: flex; gap: 28px; overflow-x: auto; scroll-snap-type: x mandatory; padding: 8px max(16px, calc((100vw - 72rem) / 2)) 28px; scrollbar-width: none; }
+        .gallery::-webkit-scrollbar { display: none; }
+        .gallery-item { scroll-snap-align: center; flex-shrink: 0; margin: 0; transition: transform .3s ease; }
+        .gallery-item:hover { transform: translateY(-6px); }
+        .gal-btn { width: 44px; height: 44px; border-radius: 9999px; background: #F5F7FF; color: #5B6CFF; display: inline-flex; align-items: center; justify-content: center; transition: background .2s, color .2s; }
+        .gal-btn:hover { background: linear-gradient(135deg,#5B6CFF,#8E7BFF); color: #fff; }
+        .shot-crop { border-radius: 20px; overflow: hidden; background: #F9FAFE; border: 1px solid #E6E9FB; box-shadow: 0 12px 30px rgba(27,37,89,.10); }
+        .shot-crop img { width: 100%; height: 100%; object-fit: cover; display: block; }
         .qa { display: flex; flex-direction: column; align-items: center; gap: 5px; font-size: 8.5px; font-weight: 600; color: #1B2559; text-align: center; line-height: 1.1; }
         .qa span.ic { width: 38px; height: 38px; border-radius: 13px; display: flex; align-items: center; justify-content: center; color: #fff; font-size: 14px; }
         @keyframes mp-float { 0%,100% { translate: 0 0; } 50% { translate: 0 -10px; } }
@@ -382,77 +397,21 @@
                 </div>
             </div>
 
-            <!-- Phone mockups -->
-            <div class="relative flex justify-center items-center h-[560px] lg:h-[600px]">
-                <!-- QR pass (belakang) -->
-                <div class="phone absolute hidden sm:block right-[2%] lg:right-[-2%] top-14 rotate-[8deg] scale-[.88] mp-float-slow">
+            <!-- Phone (screenshot asli aplikasi) -->
+            <div class="relative flex justify-center items-center h-[600px] lg:h-[640px]">
+                <!-- Visitor pass (belakang) -->
+                <div class="phone absolute hidden sm:block right-[2%] lg:right-[-2%] top-12 rotate-[8deg] scale-[.88] mp-float-slow">
                     <div class="phone-screen">
-                        <div class="phone-notch"></div>
-                        <div class="mp-grad h-40 px-5 pt-10 text-white">
-                            <p class="text-[10px] opacity-80">Access</p>
-                            <p class="text-base font-bold">Visitor Pass</p>
-                        </div>
-                        <div class="mx-4 -mt-16 bg-white rounded-3xl p-4 shadow-lg text-center">
-                            <p class="text-[10px] mp-muted">Show this QR at the guard house</p>
-                            <svg id="mp-qr" viewBox="0 0 25 25" class="w-36 h-36 mx-auto my-3" shape-rendering="crispEdges" aria-hidden="true"></svg>
-                            <p class="text-xs font-bold">Visitor &middot; 1 Guest</p>
-                            <p class="text-[10px] mp-muted">Valid today &middot; 9:00 AM &ndash; 11:59 PM</p>
-                            <div class="mt-3 inline-flex items-center gap-1 text-[10px] font-semibold text-emerald-600 bg-emerald-50 rounded-full px-3 py-1">
-                                <i class="fa-solid fa-circle-check"></i> Active
-                            </div>
-                        </div>
-                        <div class="mx-4 mt-3 grid grid-cols-2 gap-2 text-[10px]">
-                            <div class="bg-white rounded-2xl p-3"><p class="mp-muted">Vehicle</p><p class="font-bold">Car</p></div>
-                            <div class="bg-white rounded-2xl p-3"><p class="mp-muted">Host</p><p class="font-bold">Your unit</p></div>
-                        </div>
+                        <div class="phone-status"><span>9:41</span><span class="phone-island"></span><span><i class="fa-solid fa-signal"></i> <i class="fa-solid fa-wifi"></i> <i class="fa-solid fa-battery-full"></i></span></div>
+                        <img src="/assets/img/mypu3/visitorpass.webp" alt="MyPU3 Access visitor QR pass screen" class="phone-img" decoding="async" width="390" height="844">
                     </div>
                 </div>
 
-                <!-- Dashboard (depan) -->
+                <!-- Home (depan) -->
                 <div class="phone relative sm:-translate-x-16 lg:-translate-x-20 -rotate-[4deg] mp-float">
                     <div class="phone-screen">
-                        <div class="phone-notch"></div>
-                        <div class="px-4 pt-10">
-                            <div class="flex items-center justify-between">
-                                <div>
-                                    <p class="text-[10px] mp-muted">Welcome back,</p>
-                                    <p class="text-sm font-extrabold">Resident 👋</p>
-                                </div>
-                                <div class="w-8 h-8 rounded-full bg-white shadow flex items-center justify-center text-[11px]"><i class="fa-solid fa-bars"></i></div>
-                            </div>
-                            <div class="mt-4 mp-grad rounded-3xl p-4 text-white shadow-lg">
-                                <p class="text-[10px] opacity-80">Outstanding</p>
-                                <p class="text-2xl font-extrabold leading-tight">RM 0.00</p>
-                                <div class="mt-2 flex items-center justify-between">
-                                    <span class="text-[9px] bg-white/20 rounded-full px-2 py-1"><i class="fa-solid fa-circle-check"></i> All cleared</span>
-                                    <span class="text-[9px] font-bold bg-white text-[#5B6CFF] rounded-full px-3 py-1">View invoices</span>
-                                </div>
-                            </div>
-                            <p class="mt-4 text-[11px] font-bold">Quick Actions</p>
-                            <div class="mt-2 grid grid-cols-4 gap-y-3">
-                                <div class="qa"><span class="ic mp-coral"><i class="fa-solid fa-bell"></i></span>Emergency</div>
-                                <div class="qa"><span class="ic mp-grad"><i class="fa-solid fa-qrcode"></i></span>Visitor Pass</div>
-                                <div class="qa"><span class="ic mp-mint"><i class="fa-solid fa-wallet"></i></span>Bills &amp; Pay</div>
-                                <div class="qa"><span class="ic mp-sky"><i class="fa-solid fa-calendar-check"></i></span>Bookings</div>
-                                <div class="qa"><span class="ic mp-sunset"><i class="fa-solid fa-bullhorn"></i></span>Notices</div>
-                                <div class="qa"><span class="ic mp-pink"><i class="fa-solid fa-gift"></i></span>Rewards</div>
-                                <div class="qa"><span class="ic mp-sky"><i class="fa-solid fa-champagne-glasses"></i></span>Events</div>
-                                <div class="qa"><span class="ic mp-grad"><i class="fa-solid fa-square-poll-vertical"></i></span>E-Polling</div>
-                            </div>
-                            <div class="mt-4 bg-white rounded-2xl p-3 flex items-center gap-3 shadow-sm">
-                                <span class="w-8 h-8 rounded-xl mp-sunset text-white flex items-center justify-center text-[11px]"><i class="fa-solid fa-bullhorn"></i></span>
-                                <div class="min-w-0">
-                                    <p class="text-[10px] font-bold truncate">Community gotong-royong</p>
-                                    <p class="text-[9px] mp-muted truncate">Saturday &middot; 8:00 AM &middot; Main hall</p>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="absolute bottom-0 inset-x-0 bg-white px-5 py-3 flex justify-between text-[9px] font-semibold mp-muted">
-                            <span class="text-[#5B6CFF] text-center"><i class="fa-solid fa-house block text-sm"></i>Home</span>
-                            <span class="text-center"><i class="fa-solid fa-qrcode block text-sm"></i>Access</span>
-                            <span class="text-center"><i class="fa-solid fa-receipt block text-sm"></i>Bills</span>
-                            <span class="text-center"><i class="fa-solid fa-users block text-sm"></i>Community</span>
-                        </div>
+                        <div class="phone-status"><span>9:41</span><span class="phone-island"></span><span><i class="fa-solid fa-signal"></i> <i class="fa-solid fa-wifi"></i> <i class="fa-solid fa-battery-full"></i></span></div>
+                        <img src="/assets/img/mypu3/home.webp" alt="MyPU3 Access home dashboard screen" class="phone-img" decoding="async" width="390" height="844">
                     </div>
                 </div>
             </div>
@@ -504,12 +463,9 @@
                         <div class="flex-1">
                             <div class="mp-chip mp-grad"><i class="fa-solid fa-qrcode"></i></div>
                             <h3 class="mt-5 text-xl font-bold">Visitor Access &amp; QR Pass</h3>
-                            <p class="mt-2 text-sm mp-muted leading-relaxed">Pre-register visitors and send them a QR pass. Guards scan it at the gate for fast, recorded entry.</p>
+                            <p class="mt-2 text-sm mp-muted leading-relaxed">Pre-register guests with a single, multiple or long-term pass and share the QR. Guards scan it at the main gate for fast, recorded entry.</p>
                         </div>
-                        <div class="shrink-0 self-center bg-[#F5F7FF] rounded-3xl p-4 text-center">
-                            <svg id="mp-qr2" viewBox="0 0 25 25" class="w-28 h-28" shape-rendering="crispEdges" aria-hidden="true"></svg>
-                            <p class="mt-2 text-[11px] font-bold text-emerald-600"><i class="fa-solid fa-circle-check"></i> Verified</p>
-                        </div>
+                        <div class="shrink-0 self-center w-full sm:w-56"><div class="shot-crop h-64"><img src="/assets/img/mypu3/visitorpass.webp" alt="Visitor QR pass in the app" decoding="async" style="object-position:center 38%"></div></div>
                     </div>
                 </div>
                 <!-- Emergency -->
@@ -523,30 +479,25 @@
                 <div class="mp-card p-7 md:col-span-3">
                     <div class="mp-chip mp-mint"><i class="fa-solid fa-wallet"></i></div>
                     <h3 class="mt-5 text-xl font-bold">Bills &amp; Payments</h3>
-                    <p class="mt-2 text-sm mp-muted leading-relaxed">See outstanding amounts and invoices, pay by QR (Touch 'n Go) and receive an official receipt.</p>
-                    <div class="mt-5 flex items-center justify-between bg-[#F5F7FF] rounded-2xl px-4 py-3 text-sm">
-                        <span class="mp-muted">Maintenance fee</span>
-                        <span class="text-xs font-bold text-emerald-600 bg-emerald-50 rounded-full px-3 py-1">Paid</span>
-                    </div>
+                    <p class="mt-2 text-sm mp-muted leading-relaxed">See active bills and due dates, pay by QR (Touch 'n Go) or upload a payment receipt, and keep your full payment history.</p>
+                    <div class="mt-6 flex justify-center"><div class="shot-crop h-60 w-64"><img src="/assets/img/mypu3/bills.webp" alt="Billing screen in the app" decoding="async" style="object-position:center 22%"></div></div>
                 </div>
                 <!-- Rewards -->
                 <div class="mp-card p-7 md:col-span-3">
                     <div class="mp-chip mp-pink"><i class="fa-solid fa-gift"></i></div>
                     <h3 class="mt-5 text-xl font-bold">Rewards for paying on time</h3>
-                    <p class="mt-2 text-sm mp-muted leading-relaxed">Earn perks and discount vouchers for on-time payments, redeemable at partner merchants in the area.</p>
-                    <div class="mt-5 flex items-center gap-3 rounded-2xl px-4 py-3 text-sm text-white mp-grad">
-                        <i class="fa-solid fa-ticket"></i><span class="font-semibold">Voucher unlocked</span>
-                    </div>
+                    <p class="mt-2 text-sm mp-muted leading-relaxed">Pay on time to climb Silver, Gold and Platinum tiers and unlock discount vouchers from local partner merchants.</p>
+                    <div class="mt-6 flex justify-center"><div class="shot-crop h-60 w-64"><img src="/assets/img/mypu3/rewards.webp" alt="Rewards screen in the app" decoding="async" style="object-position:center 8%"></div></div>
                 </div>
 
                 <!-- Fitur kecil -->
                 <div class="mp-card p-6 md:col-span-2">
                     <div class="flex items-center gap-4"><div class="mp-chip mp-sky shrink-0"><i class="fa-solid fa-calendar-check"></i></div><h3 class="font-bold">Facility Pre-Booking</h3></div>
-                    <p class="mt-3 text-sm mp-muted leading-relaxed">Check availability and book the pool, gym or BBQ area.</p>
+                    <p class="mt-3 text-sm mp-muted leading-relaxed">Reserve the community hall, pool, gym, BBQ pit, tennis court and more.</p>
                 </div>
                 <div class="mp-card p-6 md:col-span-2">
                     <div class="flex items-center gap-4"><div class="mp-chip mp-sunset shrink-0"><i class="fa-solid fa-bullhorn"></i></div><h3 class="font-bold">Announcements</h3></div>
-                    <p class="mt-3 text-sm mp-muted leading-relaxed">Community notices and push notifications straight from the committee.</p>
+                    <p class="mt-3 text-sm mp-muted leading-relaxed">Notice board, urgent alerts and push notifications from the committee, plus a feedback ticket system.</p>
                 </div>
                 <div class="mp-card p-6 md:col-span-2">
                     <div class="flex items-center gap-4"><div class="mp-chip mp-grad shrink-0"><i class="fa-solid fa-champagne-glasses"></i></div><h3 class="font-bold">Events &amp; RSVP</h3></div>
@@ -573,6 +524,104 @@
                     <p class="mt-3 text-sm mp-muted leading-relaxed">Auto-fill visitor details by scanning an ID card or driving licence.</p>
                 </div>
             </div>
+        </div>
+    </section>
+
+    <!-- Galeri screenshot asli -->
+    <section id="screens" class="py-20 bg-white scroll-mt-16 overflow-hidden">
+        <div class="max-w-6xl mx-auto lg:px-0 md:px-8 px-4 flex flex-wrap items-end justify-between gap-4">
+            <div>
+                <p class="text-xs font-bold tracking-[0.2em] text-[#5B6CFF] uppercase">Inside the app</p>
+                <h2 class="mt-2 text-3xl md:text-4xl font-extrabold">Take a look at MyPU3 Access</h2>
+                <p class="mt-3 mp-muted max-w-2xl">Real screens from the resident app. Swipe to see more.</p>
+            </div>
+            <div class="hidden sm:flex gap-2">
+                <button type="button" class="gal-btn" data-dir="-1" aria-label="Previous screens"><i class="fa-solid fa-arrow-left"></i></button>
+                <button type="button" class="gal-btn" data-dir="1" aria-label="Next screens"><i class="fa-solid fa-arrow-right"></i></button>
+            </div>
+        </div>
+        <div id="mp-gallery" class="gallery mt-10">
+                <figure class="gallery-item">
+                    <div class="phone phone-sm">
+                        <div class="phone-screen">
+                            <div class="phone-status"><span>9:41</span><span class="phone-island"></span><span><i class="fa-solid fa-signal"></i> <i class="fa-solid fa-wifi"></i> <i class="fa-solid fa-battery-full"></i></span></div>
+                            <img src="/assets/img/mypu3/home.webp" alt="MyPU3 Access Home screen" class="phone-img" decoding="async" width="390" height="844">
+                        </div>
+                    </div>
+                    <figcaption class="mt-4 text-center"><p class="font-bold">Home</p><p class="text-xs mp-muted mt-1 max-w-[220px] mx-auto">Outstanding bills, notices, bookings and quick actions.</p></figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <div class="phone phone-sm">
+                        <div class="phone-screen">
+                            <div class="phone-status"><span>9:41</span><span class="phone-island"></span><span><i class="fa-solid fa-signal"></i> <i class="fa-solid fa-wifi"></i> <i class="fa-solid fa-battery-full"></i></span></div>
+                            <img src="/assets/img/mypu3/visitorpass.webp" alt="MyPU3 Access Visitor Pass screen" class="phone-img" decoding="async" width="390" height="844">
+                        </div>
+                    </div>
+                    <figcaption class="mt-4 text-center"><p class="font-bold">Visitor Pass</p><p class="text-xs mp-muted mt-1 max-w-[220px] mx-auto">Share a QR pass for each guest.</p></figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <div class="phone phone-sm">
+                        <div class="phone-screen">
+                            <div class="phone-status"><span>9:41</span><span class="phone-island"></span><span><i class="fa-solid fa-signal"></i> <i class="fa-solid fa-wifi"></i> <i class="fa-solid fa-battery-full"></i></span></div>
+                            <img src="/assets/img/mypu3/bills.webp" alt="MyPU3 Access Bills and Pay screen" class="phone-img" decoding="async" width="390" height="844">
+                        </div>
+                    </div>
+                    <figcaption class="mt-4 text-center"><p class="font-bold">Bills &amp; Pay</p><p class="text-xs mp-muted mt-1 max-w-[220px] mx-auto">Active bills, due dates and one-tap payment.</p></figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <div class="phone phone-sm">
+                        <div class="phone-screen">
+                            <div class="phone-status"><span>9:41</span><span class="phone-island"></span><span><i class="fa-solid fa-signal"></i> <i class="fa-solid fa-wifi"></i> <i class="fa-solid fa-battery-full"></i></span></div>
+                            <img src="/assets/img/mypu3/community.webp" alt="MyPU3 Access Community screen" class="phone-img" decoding="async" width="390" height="844">
+                        </div>
+                    </div>
+                    <figcaption class="mt-4 text-center"><p class="font-bold">Community</p><p class="text-xs mp-muted mt-1 max-w-[220px] mx-auto">Notice board, events and polls.</p></figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <div class="phone phone-sm">
+                        <div class="phone-screen">
+                            <div class="phone-status"><span>9:41</span><span class="phone-island"></span><span><i class="fa-solid fa-signal"></i> <i class="fa-solid fa-wifi"></i> <i class="fa-solid fa-battery-full"></i></span></div>
+                            <img src="/assets/img/mypu3/events.webp" alt="MyPU3 Access Events (RSVP) screen" class="phone-img" decoding="async" width="390" height="844">
+                        </div>
+                    </div>
+                    <figcaption class="mt-4 text-center"><p class="font-bold">Events (RSVP)</p><p class="text-xs mp-muted mt-1 max-w-[220px] mx-auto">RSVP and invite outside guests.</p></figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <div class="phone phone-sm">
+                        <div class="phone-screen">
+                            <div class="phone-status"><span>9:41</span><span class="phone-island"></span><span><i class="fa-solid fa-signal"></i> <i class="fa-solid fa-wifi"></i> <i class="fa-solid fa-battery-full"></i></span></div>
+                            <img src="/assets/img/mypu3/polling.webp" alt="MyPU3 Access E-Polling screen" class="phone-img" decoding="async" width="390" height="844">
+                        </div>
+                    </div>
+                    <figcaption class="mt-4 text-center"><p class="font-bold">E-Polling</p><p class="text-xs mp-muted mt-1 max-w-[220px] mx-auto">Vote and see live results.</p></figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <div class="phone phone-sm">
+                        <div class="phone-screen">
+                            <div class="phone-status"><span>9:41</span><span class="phone-island"></span><span><i class="fa-solid fa-signal"></i> <i class="fa-solid fa-wifi"></i> <i class="fa-solid fa-battery-full"></i></span></div>
+                            <img src="/assets/img/mypu3/booking.webp" alt="MyPU3 Access Pre-Booking screen" class="phone-img" decoding="async" width="390" height="844">
+                        </div>
+                    </div>
+                    <figcaption class="mt-4 text-center"><p class="font-bold">Pre-Booking</p><p class="text-xs mp-muted mt-1 max-w-[220px] mx-auto">Book shared community facilities.</p></figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <div class="phone phone-sm">
+                        <div class="phone-screen">
+                            <div class="phone-status"><span>9:41</span><span class="phone-island"></span><span><i class="fa-solid fa-signal"></i> <i class="fa-solid fa-wifi"></i> <i class="fa-solid fa-battery-full"></i></span></div>
+                            <img src="/assets/img/mypu3/rewards.webp" alt="MyPU3 Access Rewards screen" class="phone-img" decoding="async" width="390" height="844">
+                        </div>
+                    </div>
+                    <figcaption class="mt-4 text-center"><p class="font-bold">Rewards</p><p class="text-xs mp-muted mt-1 max-w-[220px] mx-auto">Tiers and vouchers for paying on time.</p></figcaption>
+                </figure>
+                <figure class="gallery-item">
+                    <div class="phone phone-sm">
+                        <div class="phone-screen">
+                            <div class="phone-status"><span>9:41</span><span class="phone-island"></span><span><i class="fa-solid fa-signal"></i> <i class="fa-solid fa-wifi"></i> <i class="fa-solid fa-battery-full"></i></span></div>
+                            <img src="/assets/img/mypu3/drawer.webp" alt="MyPU3 Access Menu screen" class="phone-img" decoding="async" width="390" height="844">
+                        </div>
+                    </div>
+                    <figcaption class="mt-4 text-center"><p class="font-bold">Menu</p><p class="text-xs mp-muted mt-1 max-w-[220px] mx-auto">E-Governance, directory and more.</p></figcaption>
+                </figure>
         </div>
     </section>
 
@@ -632,41 +681,14 @@
                     <li><i class="fa-solid fa-circle-check text-[#8E7BFF] mr-2"></i>Audit log</li>
                 </ul>
             </div>
-            <!-- Browser mockup -->
+            <!-- Screenshot asli admin portal -->
             <div class="lg:col-span-3">
-                <div class="rounded-2xl overflow-hidden bg-white shadow-2xl text-[#1B2559]">
+                <div class="rounded-2xl overflow-hidden bg-white shadow-2xl ring-1 ring-white/10">
                     <div class="flex items-center gap-1.5 px-4 py-3 bg-[#EFF1FF]">
                         <span class="w-2.5 h-2.5 rounded-full bg-[#FF7A6B]"></span><span class="w-2.5 h-2.5 rounded-full bg-[#FBBF24]"></span><span class="w-2.5 h-2.5 rounded-full bg-[#34D399]"></span>
-                        <span class="ml-3 text-[10px] mp-muted bg-white rounded-full px-3 py-1">Admin Portal &middot; Dashboard</span>
+                        <span class="ml-3 text-[10px] mp-muted bg-white rounded-full px-3 py-1 truncate">MyPU3 Access &middot; Admin Portal</span>
                     </div>
-                    <div class="flex">
-                        <div class="hidden sm:flex flex-col gap-1 w-36 p-3 bg-[#F5F7FF] text-[10px] font-semibold">
-                            <span class="rounded-lg px-2 py-1.5 text-white mp-grad"><i class="fa-solid fa-gauge mr-1"></i>Dashboard</span>
-                            <span class="px-2 py-1.5 mp-muted"><i class="fa-solid fa-users mr-1"></i>Residents</span>
-                            <span class="px-2 py-1.5 mp-muted"><i class="fa-solid fa-receipt mr-1"></i>Billings</span>
-                            <span class="px-2 py-1.5 mp-muted"><i class="fa-solid fa-id-badge mr-1"></i>Visitors</span>
-                            <span class="px-2 py-1.5 mp-muted"><i class="fa-solid fa-bullhorn mr-1"></i>Announcements</span>
-                            <span class="px-2 py-1.5 mp-muted"><i class="fa-solid fa-calendar mr-1"></i>Bookings</span>
-                            <span class="px-2 py-1.5 mp-muted"><i class="fa-solid fa-bell mr-1"></i>Alerts</span>
-                        </div>
-                        <div class="flex-1 p-4 sm:p-5">
-                            <div class="grid grid-cols-3 gap-3">
-                                <div class="rounded-xl p-3 bg-[#F5F7FF]"><p class="text-[9px] mp-muted">Residents</p><div class="mt-2 h-2 w-3/4 rounded-full mp-grad"></div></div>
-                                <div class="rounded-xl p-3 bg-[#F5F7FF]"><p class="text-[9px] mp-muted">Visitors today</p><div class="mt-2 h-2 w-1/2 rounded-full mp-sky"></div></div>
-                                <div class="rounded-xl p-3 bg-[#F5F7FF]"><p class="text-[9px] mp-muted">Collected</p><div class="mt-2 h-2 w-2/3 rounded-full mp-mint"></div></div>
-                            </div>
-                            <div class="mt-4 rounded-xl bg-[#F5F7FF] p-3">
-                                <p class="text-[9px] mp-muted">Payments this year</p>
-                                <div class="mt-3 flex items-end gap-2 h-24">
-                                    <div class="flex-1 rounded-t-md mp-grad h-[40%]"></div><div class="flex-1 rounded-t-md mp-grad h-[55%]"></div><div class="flex-1 rounded-t-md mp-grad h-[48%]"></div><div class="flex-1 rounded-t-md mp-grad h-[70%]"></div><div class="flex-1 rounded-t-md mp-grad h-[62%]"></div><div class="flex-1 rounded-t-md mp-grad h-[85%]"></div><div class="flex-1 rounded-t-md mp-sky h-[95%]"></div>
-                                </div>
-                            </div>
-                            <div class="mt-3 space-y-2 text-[10px]">
-                                <div class="flex items-center justify-between rounded-lg bg-[#F5F7FF] px-3 py-2"><span><i class="fa-solid fa-car text-[#5B6CFF] mr-2"></i>Visitor checked in</span><span class="mp-muted">Gate A</span></div>
-                                <div class="flex items-center justify-between rounded-lg bg-[#F5F7FF] px-3 py-2"><span><i class="fa-solid fa-calendar-check text-[#0EA5E9] mr-2"></i>New facility booking</span><span class="mp-muted">BBQ area</span></div>
-                            </div>
-                        </div>
-                    </div>
+                    <img src="/assets/img/mypu3/admin.webp" alt="MyPU3 Access admin portal dashboard" class="block w-full h-auto" decoding="async" width="1440" height="845">
                 </div>
             </div>
         </div>
@@ -735,25 +757,15 @@
     </main>
 
     <script>
-        // Pola QR dekoratif untuk mockup (bukan kode QR sungguhan)
+        // Tombol geser galeri screenshot
         (function () {
-            function draw(id) {
-                var svg = document.getElementById(id);
-                if (!svg) return;
-                var n = 25, seed = 7, cells = '';
-                function rnd() { seed = (seed * 9301 + 49297) % 233280; return seed / 233280; }
-                function finder(x, y) {
-                    return '<rect x="' + x + '" y="' + y + '" width="7" height="7" fill="#1B2559"/>' +
-                        '<rect x="' + (x + 1) + '" y="' + (y + 1) + '" width="5" height="5" fill="#fff"/>' +
-                        '<rect x="' + (x + 2) + '" y="' + (y + 2) + '" width="3" height="3" fill="#5B6CFF"/>';
-                }
-                for (var y = 0; y < n; y++) for (var x = 0; x < n; x++) {
-                    var inFinder = (x < 8 && y < 8) || (x > 16 && y < 8) || (x < 8 && y > 16);
-                    if (!inFinder && rnd() > 0.52) cells += '<rect x="' + x + '" y="' + y + '" width="1" height="1" fill="#1B2559"/>';
-                }
-                svg.innerHTML = cells + finder(0, 0) + finder(18, 0) + finder(0, 18);
-            }
-            draw('mp-qr'); draw('mp-qr2');
+            var g = document.getElementById('mp-gallery');
+            if (!g) return;
+            document.querySelectorAll('.gal-btn').forEach(function (b) {
+                b.addEventListener('click', function () {
+                    g.scrollBy({ left: Number(b.dataset.dir) * Math.min(g.clientWidth * 0.8, 900), behavior: 'smooth' });
+                });
+            });
         })();
     </script>
 
