@@ -1,391 +1,413 @@
 <!DOCTYPE html>
 <html lang="en">
 
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PHH 1 stop metal solutions</title>
-    <link rel="icon" href="/assets/img/phh-icon.png" type="image/png" />
-    <!-- Tailwind CSS -->
-    <script src="https://cdn.tailwindcss.com"></script>
-    <!-- font Awesome -->
-    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free/css/all.min.css">
-    <!-- Javascript & Css-Style -->
-    <link rel="stylesheet" href="/src/css/style.css">
-    <script src="/src/js/script.js" defer></script>
-</head>
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>PHH 1 stop metal solutions</title>
+        <link rel="icon" href="/assets/img/phh-icon.png" type="image/png" />
+        <!-- Tailwind CSS -->
+        <script src="https://cdn.tailwindcss.com"></script>
+        <!-- font Awesome -->
+        <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free/css/all.min.css">
+        <!-- Javascript & Css-Style -->
+        <link rel="stylesheet" href="/src/css/style.css">
+        <script src="/src/js/script.js" defer></script>
+    </head>
 
-<body class="bg-navBlue">
-    <!-- Overlay -->
-    <div id="overlay" class="fixed inset-0 bg-black bg-opacity-50 z-30 hidden transition-opacity duration-300"></div>
+    <body class="bg-navBlue">
+        <!-- Overlay -->
+        <div id="overlay" class="fixed inset-0 bg-black bg-opacity-50 z-30 hidden transition-opacity duration-300"></div>
 
 
-    <!-- Navbar -->
-    <nav id="navbar"
-        class="fixed z-40 top-0 left-0 w-full noscroll duration-200 overflow-visible text-white bg-[#1C3D69] ">
-        <div class="relative flex justify-between items-center lg:px-16 md:px-8 px-4  sm:py-3 py-0">
-            <!-- logo -->
-            <button onclick="window.location.href='/index.html'" class="flex items-center | overflow-hidden h-[40px] ">
-                <img src="/assets/img/white-logo.png" alt="Logo" class="sm:w-32 w-20">
-            </button>
+        <!-- Navbar -->
+        <nav id="navbar"
+             class="fixed z-40 top-0 left-0 w-full noscroll duration-200 overflow-visible text-white bg-[#1C3D69] ">
+            <div class="relative flex justify-between items-center lg:px-16 md:px-8 px-4  sm:py-3 py-0">
+                <!-- logo -->
+                <button onclick="window.location.href = '/index.html'" class="flex items-center | overflow-hidden h-[40px] ">
+                    <img src="/assets/img/white-logo.png" alt="Logo" class="sm:w-32 w-20">
+                </button>
 
-            <!-- desktop menu -->
-            <div class="hidden md:flex items-center | text-white font-light ">
-                <!-- list -->
-                <ul class=" flex justify-center items-center ">
-                    <!-- about -->
-                    <li>
-                        <a class="px-4 py-4  bg-[#132a47]/0 hover:bg-[#132a47]" href="/src/html/about.html"
-                            data-i18n="nav_about">About</a>
-                    </li>
-                    <!-- Products -->
-                    <li class="dropdown-group group relative">
-                        <a href="#"
-                            class="dropdown-toggle bg-[#132a47]/0 group-hover:bg-[#132a47] duration-200 px-4 py-4 flex items-center space-x-2">
+                <!-- desktop menu -->
+                <div class="hidden md:flex items-center | text-white font-light ">
+                    <!-- list -->
+                    <ul class=" flex justify-center items-center ">
+                        <!-- about -->
+                        <li>
+                            <a class="px-4 py-4  bg-[#132a47]/0 hover:bg-[#132a47]" href="/src/html/about.html"
+                               data-i18n="nav_about">About</a>
+                        </li>
+                        <!-- Products -->
+                        <li class="dropdown-group group relative">
+                            <a href="#"
+                               class="dropdown-toggle bg-[#132a47]/0 group-hover:bg-[#132a47] duration-200 px-4 py-4 flex items-center space-x-2">
+                                <span data-i18n="nav_products">Products</span>
+                                <span class="angle-up inline"><i class="fa-solid fa-angle-up"></i></span>
+                                <span class="angle-down hidden"><i class="fa-solid fa-angle-down"></i></span>
+                            </a>
+                            <div
+                                class="dropdown-content overflow-hidden max-h-0 transition-all duration-300 bg-[#132a47] absolute  w-[220px] z-50">
+                                <ul>
+                                    <li><button
+                                            class="w-full py-3 px-4 text-left hover:bg-[#1b3b5f] hover:pl-7 duration-100"
+                                            onclick="window.location.href = '/src/html/hakudo.html'">Hakudo</button></li>
+                                    <li><button
+                                            class="w-full py-3 px-4 text-left hover:bg-[#1b3b5f] hover:pl-7 duration-100"
+                                            onclick="window.location.href = '/src/html/nipponKoshuha.html'">Nippon Koshuha
+                                            Steel</button></li>
+                                    <li><button
+                                            class="w-full py-3 px-4 text-left hover:bg-[#1b3b5f] hover:pl-7 duration-100"
+                                            onclick="window.location.href = '/src/html/globalLeader.html'">Global Leader
+                                            Carbon
+                                            Material</button></li>
+                                    <li><button
+                                            class="w-full py-3 px-4 text-left hover:bg-[#1b3b5f] hover:pl-7 duration-100"
+                                            onclick="window.location.href = '/src/html/metalProduct.html'">Metal
+                                            Material</button>
+                                    </li>
+                                    <li><button
+                                            class="w-full py-3 px-4 text-left hover:bg-[#1b3b5f] hover:pl-7 duration-100"
+                                            onclick="window.location.href = '/src/html/mypu3.html'">MyPU3 Access App</button></li>
+                                </ul>
+                            </div>
+                        </li>
+                        <!-- Services -->
+                        <li class="dropdown-group group relative">
+                            <a href="#"
+                               class="dropdown-toggle bg-[#132a47]/0 group-hover:bg-[#132a47] duration-200 px-4 py-4 flex items-center space-x-2">
+                                <span data-i18n="nav_services">Services</span>
+                                <span class="angle-up inline"><i class="fa-solid fa-angle-up"></i></span>
+                                <span class="angle-down hidden"><i class="fa-solid fa-angle-down"></i></span>
+                            </a>
+                            <!-- dropdown utama -->
+                            <div
+                                class="dropdown-content absolute left-0 hidden group-hover:block bg-[#132a47] w-[220px] z-50">
+                                <ul>
+                                    <!-- Malaysia -->
+                                    <li class="relative group/child">
+                                        <a href="/src/html/machineData.html"
+                                           class="w-full py-3 px-4 flex items-center text-left hover:bg-[#1b3b5f] hover:pl-7 duration-100">
+                                            <span data-i18n="nav_malaysia">Malaysia</span>
+                                            <span><img class="w-7 ml-3"
+                                                       src="https://upload.wikimedia.org/wikipedia/commons/6/66/Flag_of_Malaysia.svg"
+                                                       alt=""></span>
+                                        </a>
+                                        <!-- Submenu Malaysia -->
+                                        <ul
+                                            class="absolute left-full top-0 hidden group-hover/child:block bg-[#132a47] w-[250px] shadow-lg z-50">
+                                            <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
+                                                        onclick="window.location.href = '/src/html/machineData.html#LaserCutting'" data-i18n="md_laser_cutting">Laser
+                                                    Cutting</button></li>
+                                            <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
+                                                        onclick="window.location.href = '/src/html/machineData.html#CncGantry'" data-i18n="md_cnc_gantry">CNC
+                                                    Gantry Plasma Flame Cutting</button></li>
+                                            <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
+                                                        onclick="window.location.href = '/src/html/machineData.html#AluminiumCutting'" data-i18n="md_aluminium_cutting">Aluminium
+                                                    Cutting and Milling</button></li>
+                                            <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
+                                                        onclick="window.location.href = '/src/html/machineData.html#BandsawMachine'" data-i18n="md_bandsaw_machine">Bandsaw
+                                                    Machine</button></li>
+                                            <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
+                                                        onclick="window.location.href = '/src/html/machineData.html#ManualCut'" data-i18n="md_manual_cut">Manual
+                                                    Cut</button></li>
+                                            <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
+                                                        onclick="window.location.href = '/src/html/machineData.html#Milling'" data-i18n="md_milling">Milling</button>
+                                            </li>
+                                            <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
+                                                        onclick="window.location.href = '/src/html/machineData.html#RoughGrinding'" data-i18n="md_rough_grinding">Rough
+                                                    Grinding</button></li>
+                                            <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
+                                                        onclick="window.location.href = '/src/html/machineData.html#CncMachining'" data-i18n="md_cnc_machining">CNC
+                                                    Machining</button></li>
+                                            <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
+                                                        onclick="window.location.href = '/src/html/machineData.html#SurfaceGrinding'" data-i18n="md_surface_grinding">Surface Grinding</button></li>
+                                            <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
+                                                        onclick="window.location.href = '/src/html/machineData.html#Logistic'" data-i18n="md_logistic">Logistics</button>
+                                            </li>
+                                            <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
+                                                        onclick="window.location.href = '/src/html/machineData.html#Others'" data-i18n="md_others">Others</button>
+                                            </li>
+                                        </ul>
+                                    </li>
+                                    <!-- Indonesia -->
+                                    <li class="relative group/child">
+                                        <a href="/src/html/machineDataIndo.html"
+                                           class="w-full py-3 px-4 flex items-center text-left hover:bg-[#1b3b5f] hover:pl-7 duration-100">
+                                            <span data-i18n="nav_indonesia">Indonesia</span>
+                                            <span><img class="w-7 ml-3"
+                                                       src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Flag_of_Indonesia.svg/800px-Flag_of_Indonesia.svg.png"
+                                                       alt=""></span>
+                                        </a>
+                                        <!-- Submenu Indonesia -->
+                                        <ul
+                                            class="absolute left-full top-0 hidden group-hover/child:block bg-[#132a47] w-[250px] shadow-lg z-50">
+                                            <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
+                                                        onclick="window.location.href = '/src/html/machineDataIndo.html#CncGantry'" data-i18n="mdi_cnc_gantry">CNC
+                                                    Gantry Plasma Flame Cutting</button></li>
+                                            <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
+                                                        onclick="window.location.href = '/src/html/machineDataIndo.html#Aluminium'" data-i18n="mdi_aluminium_cutting">Aluminium
+                                                    Cutting and Milling</button></li>
+                                            <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
+                                                        onclick="window.location.href = '/src/html/machineDataIndo.html#Bandsaw'" data-i18n="mdi_bandsaw_machine">Bandsaw
+                                                    Machine</button></li>
+                                            <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
+                                                        onclick="window.location.href = '/src/html/machineDataIndo.html#ManualCut'" data-i18n="mdi_manual_cut">Manual
+                                                    Cut</button></li>
+                                            <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
+                                                        onclick="window.location.href = '/src/html/machineDataIndo.html#Milling'" data-i18n="mdi_milling">Milling</button>
+                                            </li>
+                                            <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
+                                                        onclick="window.location.href = '/src/html/machineDataIndo.html#CNCMachining'" data-i18n="mdi_cnc_machining">CNC
+                                                    Machining</button></li>
+                                            <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
+                                                        onclick="window.location.href = '/src/html/machineDataIndo.html#Surface'" data-i18n="mdi_surface_grinding">Surface
+                                                    Grinding</button></li>
+                                        </ul>
+                                    </li>
+                                </ul>
+                            </div>
+                        </li>
+                        <li>
+                            <a class="px-4 py-4 bg-[#132a47]/0 hover:bg-[#132a47]" href="#"
+                               data-i18n="nav_events_news">Events & News</a>
+                        </li>
+                        <li>
+                            <a class="px-4 py-4  bg-[#132a47]/0 hover:bg-[#132a47]" href="/src/html/contact.html"
+                               data-i18n="nav_contact">Contact</a>
+                        </li>
+                    </ul>
+
+                    <!-- shop,profile, lang dropdown -->
+                    <div class="flex items-center space-x-6 ml-6 ">
+                        <i class="fa-solid fa-cart-shopping cursor-pointer"></i>
+                        <i class="fa-solid fa-user cursor-pointer"></i>
+
+                        <!-- Language Selector -->
+                        <div class="dropdown-group group relative">
+                            <button
+                                class="flex items-center space-x-1 cursor-pointer dropdown-toggle hover:text-white/80 transition"
+                                id="lang-selector-btn">
+                                <i class="fa-solid fa-globe"></i>
+                                <span id="current-lang-display" class="uppercase text-sm font-medium">EN</span>
+                            </button>
+                            <div
+                                class="dropdown-content overflow-hidden max-h-0 transition-all duration-300 bg-[#132a47] absolute right-0 top-full mt-4 w-[240px] z-50">
+                                <ul class="py-2 text-sm text-white/90">
+                                    <li><button onclick="setLanguage('ms')" class="w-full flex items-center space-x-3 px-4 py-3 hover:bg-[#1b3b5f]"><img src="https://upload.wikimedia.org/wikipedia/commons/6/66/Flag_of_Malaysia.svg" class="w-5 h-[14px] object-cover rounded-sm border border-white/20"> <span class="whitespace-nowrap">BAHASA MALAYSIA</span></button></li>
+                                    <li><button onclick="setLanguage('en')" class="w-full flex items-center space-x-3 px-4 py-3 hover:bg-[#1b3b5f]"><img src="https://upload.wikimedia.org/wikipedia/en/a/ae/Flag_of_the_United_Kingdom.svg" class="w-5 h-[14px] object-cover rounded-sm border border-white/20"> <span>ENGLISH</span></button></li>
+                                    <li><button onclick="setLanguage('zh')" class="w-full flex items-center space-x-3 px-4 py-3 hover:bg-[#1b3b5f]"><img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Flag_of_the_People%27s_Republic_of_China.svg" class="w-5 h-[14px] object-cover rounded-sm border border-white/20"> <span>CHINESE</span></button></li>
+                                    <li><button onclick="setLanguage('ja')" class="w-full flex items-center space-x-3 px-4 py-3 hover:bg-[#1b3b5f]"><img src="https://upload.wikimedia.org/wikipedia/en/9/9e/Flag_of_Japan.svg" class="w-5 h-[14px] object-cover rounded-sm border border-white/20"> <span>JAPANESE</span></button></li>
+                                    <li><button onclick="setLanguage('id')" class="w-full flex items-center space-x-3 px-4 py-3 hover:bg-[#1b3b5f]"><img src="https://upload.wikimedia.org/wikipedia/commons/9/9f/Flag_of_Indonesia.svg" class="w-5 h-[14px] object-cover rounded-sm border border-white/20"> <span>INDONESIA</span></button></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!--  Burger -->
+                <button id="mobileMenuToggle" class="py-4 md:hidden">
+                    <i class="fa-solid fa-bars text-lg"></i>
+                </button>
+            </div>
+            <!-- mobile navbar -->
+            <div id="mobileMenu" class="max-h-0 relative w-full  top-18 bg-[#1C3D69] overflow-hidden  duration-500">
+                <ul class=" w-full m:text-base text-sm">
+                    <li><a class="py-3 px-4 w-full block bg-[#132a47]/0 hover:bg-[#132a47]" href="/src/html/about.html"
+                           data-i18n="nav_about">About</a></li>
+                    <!-- Products mobile nav -->
+                    <li class="dropdown-group hover:bg-[#132a47] duration-100">
+                        <a class="py-3 px-4 w-full block flex justify-between items-center cursor-pointer dropdown-toggle">
                             <span data-i18n="nav_products">Products</span>
                             <span class="angle-up inline"><i class="fa-solid fa-angle-up"></i></span>
                             <span class="angle-down hidden"><i class="fa-solid fa-angle-down"></i></span>
                         </a>
-                        <div
-                            class="dropdown-content overflow-hidden max-h-0 transition-all duration-300 bg-[#132a47] absolute  w-[220px] z-50">
-                            <ul>
-                                <li><button
-                                        class="w-full py-3 px-4 text-left hover:bg-[#1b3b5f] hover:pl-7 duration-100"
-                                        onclick="window.location.href='/src/html/hakudo.html'">Hakudo</button></li>
-                                <li><button
-                                        class="w-full py-3 px-4 text-left hover:bg-[#1b3b5f] hover:pl-7 duration-100"
-                                        onclick="window.location.href='/src/html/nipponKoshuha.html'">Nippon Koshuha
-                                        Steel</button></li>
-                                <li><button
-                                        class="w-full py-3 px-4 text-left hover:bg-[#1b3b5f] hover:pl-7 duration-100"
-                                        onclick="window.location.href='/src/html/globalLeader.html'">Global Leader
-                                        Carbon
-                                        Material</button></li>
-                                <li><button
-                                        class="w-full py-3 px-4 text-left hover:bg-[#1b3b5f] hover:pl-7 duration-100"
-                                        onclick="window.location.href='/src/html/metalProduct.html'">Metal
-                                        Material</button>
-                                </li>
-                                <li><button
-                                        class="w-full py-3 px-4 text-left hover:bg-[#1b3b5f] hover:pl-7 duration-100"
-                                        onclick="window.location.href='/src/html/mypu3.html'">MyPU3 Access App</button></li>
-                            </ul>
-                        </div>
+                        <ul class="dropdown-content overflow-hidden max-h-0 transition-all duration-300">
+                            <li><a class="py-3 pr-4 pl-10 hover:pl-14 duration-200 w-full block text-white/80 m:text-base text-sm"
+                                   href="/src/html/hakudo.html">Hakudo</a></li>
+                            <li><a class="py-3 pr-4 pl-10 hover:pl-14 duration-200 w-full block text-white/80 m:text-base text-sm"
+                                   href="/src/html/nipponKoshuha.html">Nippon Koshuha Steel</a></li>
+                            <li><a class="py-3 pr-4 pl-10 hover:pl-14 duration-200 w-full block text-white/80 m:text-base text-sm"
+                                   href="/src/html/globalLeader.html">Global Leader Carbon
+                                    Material</a></li>
+                            <li><a class="py-3 pr-4 pl-10 hover:pl-14 duration-200 w-full block text-white/80 m:text-base text-sm"
+                                   href="/src/html/metalProduct.html">Metal
+                                    Material</a></li>
+                            <li><a class="py-3 pr-4 pl-10 hover:pl-14 duration-200 w-full block text-white/80 m:text-base text-sm"
+                                    href="/src/html/mypu3.html">MyPU3 Access App</a></li>
+                        </ul>
                     </li>
-                    <!-- Services -->
-                    <li class="dropdown-group group relative">
-                        <a href="#"
-                            class="dropdown-toggle bg-[#132a47]/0 group-hover:bg-[#132a47] duration-200 px-4 py-4 flex items-center space-x-2">
+
+                    <!-- Services mobile nav -->
+                    <li class="dropdown-group bg-[#1C3D69] hover:bg-[#132a47] h-full">
+                        <a class="dropdown-toggle py-3 px-4 w-full block flex justify-between items-center text-sm sm:text-base cursor-pointer">
                             <span data-i18n="nav_services">Services</span>
                             <span class="angle-up inline"><i class="fa-solid fa-angle-up"></i></span>
                             <span class="angle-down hidden"><i class="fa-solid fa-angle-down"></i></span>
                         </a>
-                        <!-- dropdown utama -->
-                        <div
-                            class="dropdown-content absolute left-0 hidden group-hover:block bg-[#132a47] w-[220px] z-50">
-                            <ul>
-                                <!-- Malaysia -->
-                                <li class="relative group/child">
-                                    <a href="/src/html/machineData.html"
-                                        class="w-full py-3 px-4 flex items-center text-left hover:bg-[#1b3b5f] hover:pl-7 duration-100">
-                                        <span data-i18n="nav_malaysia">Malaysia</span>
-                                        <span><img class="w-7 ml-3"
-                                                src="https://upload.wikimedia.org/wikipedia/commons/6/66/Flag_of_Malaysia.svg"
-                                                alt=""></span>
-                                    </a>
-                                    <!-- Submenu Malaysia -->
-                                    <ul
-                                        class="absolute left-full top-0 hidden group-hover/child:block bg-[#132a47] w-[250px] shadow-lg z-50">
-                                        <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
-                                                onclick="window.location.href='/src/html/machineData.html#LaserCutting'" data-i18n="md_laser_cutting">Laser
-                                                Cutting</button></li>
-                                        <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
-                                                onclick="window.location.href='/src/html/machineData.html#CncGantry'" data-i18n="md_cnc_gantry">CNC
-                                                Gantry Plasma Flame Cutting</button></li>
-                                        <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
-                                                onclick="window.location.href='/src/html/machineData.html#AluminiumCutting'" data-i18n="md_aluminium_cutting">Aluminium
-                                                Cutting and Milling</button></li>
-                                        <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
-                                                onclick="window.location.href='/src/html/machineData.html#BandsawMachine'" data-i18n="md_bandsaw_machine">Bandsaw
-                                                Machine</button></li>
-                                        <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
-                                                onclick="window.location.href='/src/html/machineData.html#ManualCut'" data-i18n="md_manual_cut">Manual
-                                                Cut</button></li>
-                                        <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
-                                                onclick="window.location.href='/src/html/machineData.html#Milling'" data-i18n="md_milling">Milling</button>
-                                        </li>
-                                        <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
-                                                onclick="window.location.href='/src/html/machineData.html#RoughGrinding'" data-i18n="md_rough_grinding">Rough
-                                                Grinding</button></li>
-                                        <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
-                                                onclick="window.location.href='/src/html/machineData.html#CncMachining'" data-i18n="md_cnc_machining">CNC
-                                                Machining</button></li>
-                                        <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
-                                                onclick="window.location.href='/src/html/machineData.html#SurfaceGrinding'" data-i18n="md_surface_grinding">Surface Grinding</button></li>
-                                        <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
-                                                onclick="window.location.href='/src/html/machineData.html#Logistic'" data-i18n="md_logistic">Logistics</button>
-                                        </li>
-                                        <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
-                                                onclick="window.location.href='/src/html/machineData.html#Others'" data-i18n="md_others">Others</button>
-                                        </li>
-                                    </ul>
-                                </li>
-                                <!-- Indonesia -->
-                                <li class="relative group/child">
-                                    <a href="/src/html/machineDataIndo.html"
-                                        class="w-full py-3 px-4 flex items-center text-left hover:bg-[#1b3b5f] hover:pl-7 duration-100">
-                                        <span data-i18n="nav_indonesia">Indonesia</span>
-                                        <span><img class="w-7 ml-3"
-                                                src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Flag_of_Indonesia.svg/800px-Flag_of_Indonesia.svg.png"
-                                                alt=""></span>
-                                    </a>
-                                    <!-- Submenu Indonesia -->
-                                    <ul
-                                        class="absolute left-full top-0 hidden group-hover/child:block bg-[#132a47] w-[250px] shadow-lg z-50">
-                                        <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
-                                                onclick="window.location.href='/src/html/machineDataIndo.html#CncGantry'" data-i18n="mdi_cnc_gantry">CNC
-                                                Gantry Plasma Flame Cutting</button></li>
-                                        <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
-                                                onclick="window.location.href='/src/html/machineDataIndo.html#Aluminium'" data-i18n="mdi_aluminium_cutting">Aluminium
-                                                Cutting and Milling</button></li>
-                                        <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
-                                                onclick="window.location.href='/src/html/machineDataIndo.html#Bandsaw'" data-i18n="mdi_bandsaw_machine">Bandsaw
-                                                Machine</button></li>
-                                        <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
-                                                onclick="window.location.href='/src/html/machineDataIndo.html#ManualCut'" data-i18n="mdi_manual_cut">Manual
-                                                Cut</button></li>
-                                        <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
-                                                onclick="window.location.href='/src/html/machineDataIndo.html#Milling'" data-i18n="mdi_milling">Milling</button>
-                                        </li>
-                                        <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
-                                                onclick="window.location.href='/src/html/machineDataIndo.html#CNCMachining'" data-i18n="mdi_cnc_machining">CNC
-                                                Machining</button></li>
-                                        <li><button class="w-full py-2 px-4 text-left hover:bg-[#1b3b5f]"
-                                                onclick="window.location.href='/src/html/machineDataIndo.html#Surface'" data-i18n="mdi_surface_grinding">Surface
-                                                Grinding</button></li>
-                                    </ul>
-                                </li>
-                            </ul>
-                        </div>
+                        <ul class="dropdown-content relative max-h-0 overflow-hidden transition-all duration-300 bg-[#1C3D69]">
+                            <!-- Malaysia -->
+                            <li class="bg-[#132a47] z-10 relative">
+                                <button onclick="window.location.href = '/src/html/machineData.html'"
+                                        class="py-3 pl-8 w-full flex justify-between items-center text-sm sm:text-base text-white">
+                                    <span class="flex items-center"><span data-i18n="nav_malaysia">Malaysia</span> <img class="w-7 ml-3"
+                                                                                                                        src="https://upload.wikimedia.org/wikipedia/commons/6/66/Flag_of_Malaysia.svg"
+                                                                                                                        alt=""></span>
+                                </button>
+                                <ul class="h-full bg-[#132a47] w-full transition-all duration-300 pl-12 text-xs">
+                                    <li><a href="/src/html/machineData.html#LaserCutting" class="block py-2 text-white/70" data-i18n="md_laser_cutting">Laser Cutting</a></li>
+                                    <li><a href="/src/html/machineData.html#CncGantry" class="block py-2 text-white/70" data-i18n="md_cnc_gantry">CNC Gantry Plasma Flame Cutting</a></li>
+                                    <li><a href="/src/html/machineData.html#AluminiumCutting" class="block py-2 text-white/70" data-i18n="md_aluminium_cutting">Aluminium Cutting and Milling</a></li>
+                                    <li><a href="/src/html/machineData.html#BandsawMachine" class="block py-2 text-white/70" data-i18n="md_bandsaw_machine">Bandsaw Machine</a></li>
+                                    <li><a href="/src/html/machineData.html#ManualCut" class="block py-2 text-white/70" data-i18n="md_manual_cut">Manual Cut</a></li>
+                                    <li><a href="/src/html/machineData.html#Milling" class="block py-2 text-white/70" data-i18n="md_milling">Milling</a></li>
+                                    <li><a href="/src/html/machineData.html#RoughGrinding" class="block py-2 text-white/70" data-i18n="md_rough_grinding">Rough Grinding</a></li>
+                                    <li><a href="/src/html/machineData.html#CncMachining" class="block py-2 text-white/70" data-i18n="md_cnc_machining">CNC Machining</a></li>
+                                    <li><a href="/src/html/machineData.html#SurfaceGrinding" class="block py-2 text-white/70" data-i18n="md_surface_grinding">Surface Grinding</a></li>
+                                    <li><a href="/src/html/machineData.html#Logistic" class="block py-2 text-white/70" data-i18n="md_logistic">Logistics</a></li>
+                                    <li><a href="/src/html/machineData.html#Others" class="block py-2 text-white/70" data-i18n="md_others">Others</a></li>
+                                </ul>
+                            </li>
+                            <!-- Indonesia -->
+                            <li class="bg-[#132a47] z-10 relative">
+                                <button onclick="window.location.href = '/src/html/machineDataIndo.html'"
+                                        class="py-3 pl-8 w-full flex justify-between items-center text-sm sm:text-base text-white">
+                                    <span class="flex items-center"><span data-i18n="nav_indonesia">Indonesia</span><img class="w-7 ml-3"
+                                                                                                                         src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Flag_of_Indonesia.svg/800px-Flag_of_Indonesia.svg.png"
+                                                                                                                         alt=""></span>
+                                </button>
+                                <ul class="h-full bg-[#132a47] w-full transition-all duration-300 pl-12 text-xs">
+                                    <li><a href="/src/html/machineDataIndo.html#CncGantry" class="block py-2 text-white/70" data-i18n="mdi_cnc_gantry">CNC Gantry Plasma Flame Cutting</a></li>
+                                    <li><a href="/src/html/machineDataIndo.html#Aluminium" class="block py-2 text-white/70" data-i18n="mdi_aluminium_cutting">Aluminium Cutting and Milling</a></li>
+                                    <li><a href="/src/html/machineDataIndo.html#Bandsaw" class="block py-2 text-white/70" data-i18n="mdi_bandsaw_machine">Bandsaw Machine</a></li>
+                                    <li><a href="/src/html/machineDataIndo.html#ManualCut" class="block py-2 text-white/70" data-i18n="mdi_manual_cut">Manual Cut</a></li>
+                                    <li><a href="/src/html/machineDataIndo.html#Milling" class="block py-2 text-white/70" data-i18n="mdi_milling">Milling</a></li>
+                                    <li><a href="/src/html/machineDataIndo.html#CNCMachining" class="block py-2 text-white/70" data-i18n="mdi_cnc_machining">CNC Machining</a></li>
+                                    <li><a href="/src/html/machineDataIndo.html#Surface" class="block py-2 text-white/70" data-i18n="mdi_surface_grinding">Surface Grinding</a></li>
+                                </ul>
+                            </li>
+                        </ul>
                     </li>
-                    <li>
-                        <a class="px-4 py-4 bg-[#132a47]/0 hover:bg-[#132a47]" href="#"
-                            data-i18n="nav_events_news">Events & News</a>
-                    </li>
-                    <li>
-                        <a class="px-4 py-4  bg-[#132a47]/0 hover:bg-[#132a47]" href="/src/html/contact.html"
-                            data-i18n="nav_contact">Contact</a>
+
+                    <li><a class="py-3 px-4 w-full block bg-[#132a47]/0 hover:bg-[#132a47] m:text-base text-sm" href=""
+                           data-i18n="nav_events_news">Events & News</a></li>
+                    <li><a class="py-3 px-4 w-full block bg-[#132a47]/0 hover:bg-[#132a47] m:text-base text-sm"
+                           href="/src/html/contact.html" data-i18n="nav_contact">Contact</a></li>
+
+                    <!-- Language mobile nav -->
+                    <li class="dropdown-group hover:bg-[#132a47] duration-100 border-t border-white/10">
+                        <a class="py-3 px-4 w-full block flex justify-between items-center cursor-pointer dropdown-toggle">
+                            <div class="flex items-center space-x-2">
+                                <i class="fa-solid fa-globe"></i>
+                                <span>Language: <span id="mobile-current-lang-display"
+                                                      class="uppercase font-medium">EN</span></span>
+                            </div>
+                            <span class="angle-up inline"><i class="fa-solid fa-angle-up"></i></span>
+                            <span class="angle-down hidden"><i class="fa-solid fa-angle-down"></i></span>
+                        </a>
+                        <ul class="dropdown-content overflow-hidden max-h-0 transition-all duration-300">
+                            <li><button onclick="setLanguage('ms');" class="py-3 pr-4 pl-10 hover:pl-14 duration-200 w-full flex items-center space-x-3 block text-white/80 m:text-base text-sm"><img src="https://upload.wikimedia.org/wikipedia/commons/6/66/Flag_of_Malaysia.svg" class="w-5 h-[14px] object-cover rounded-sm border border-white/20"> <span class="whitespace-nowrap">BAHASA MALAYSIA</span></button></li>
+                            <li><button onclick="setLanguage('en');" class="py-3 pr-4 pl-10 hover:pl-14 duration-200 w-full flex items-center space-x-3 block text-white/80 m:text-base text-sm"><img src="https://upload.wikimedia.org/wikipedia/en/a/ae/Flag_of_the_United_Kingdom.svg" class="w-5 h-[14px] object-cover rounded-sm border border-white/20"> <span>ENGLISH</span></button></li>
+                            <li><button onclick="setLanguage('zh');" class="py-3 pr-4 pl-10 hover:pl-14 duration-200 w-full flex items-center space-x-3 block text-white/80 m:text-base text-sm"><img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Flag_of_the_People%27s_Republic_of_China.svg" class="w-5 h-[14px] object-cover rounded-sm border border-white/20"> <span>CHINESE</span></button></li>
+                            <li><button onclick="setLanguage('ja');" class="py-3 pr-4 pl-10 hover:pl-14 duration-200 w-full flex items-center space-x-3 block text-white/80 m:text-base text-sm"><img src="https://upload.wikimedia.org/wikipedia/en/9/9e/Flag_of_Japan.svg" class="w-5 h-[14px] object-cover rounded-sm border border-white/20"> <span>JAPANESE</span></button></li>
+                            <li><button onclick="setLanguage('id');" class="py-3 pr-4 pl-10 hover:pl-14 duration-200 w-full flex items-center space-x-3 block text-white/80 m:text-base text-sm"><img src="https://upload.wikimedia.org/wikipedia/commons/9/9f/Flag_of_Indonesia.svg" class="w-5 h-[14px] object-cover rounded-sm border border-white/20"> <span>INDONESIA</span></button></li>
+                        </ul>
                     </li>
                 </ul>
+            </div>
+        </nav>
 
-                <!-- shop,profile, lang dropdown -->
-                <div class="flex items-center space-x-6 ml-6 ">
-                    <i class="fa-solid fa-cart-shopping cursor-pointer"></i>
-                    <i class="fa-solid fa-user cursor-pointer"></i>
+        <!-- Whats App Icon -->
+        <a href="https://wa.link/s20edj" target="_blank" class="fixed bottom-7 right-7 | z-50">
+            <img src="/assets/img/whatsapp-icon.png" alt="" class="w-10">
+        </a>
 
-                    <!-- Language Selector -->
-                    <div class="dropdown-group group relative">
-                        <button
-                            class="flex items-center space-x-1 cursor-pointer dropdown-toggle hover:text-white/80 transition"
-                            id="lang-selector-btn">
-                            <i class="fa-solid fa-globe"></i>
-                            <span id="current-lang-display" class="uppercase text-sm font-medium">EN</span>
-                        </button>
-                        <div
-                            class="dropdown-content overflow-hidden max-h-0 transition-all duration-300 bg-[#132a47] absolute right-0 top-full mt-4 w-[240px] z-50">
-                            <ul class="py-2 text-sm text-white/90">
-                                <li><button onclick="setLanguage('ms')" class="w-full flex items-center space-x-3 px-4 py-3 hover:bg-[#1b3b5f]"><img src="https://upload.wikimedia.org/wikipedia/commons/6/66/Flag_of_Malaysia.svg" class="w-5 h-[14px] object-cover rounded-sm border border-white/20"> <span class="whitespace-nowrap">BAHASA MALAYSIA</span></button></li>
-                                <li><button onclick="setLanguage('en')" class="w-full flex items-center space-x-3 px-4 py-3 hover:bg-[#1b3b5f]"><img src="https://upload.wikimedia.org/wikipedia/en/a/ae/Flag_of_the_United_Kingdom.svg" class="w-5 h-[14px] object-cover rounded-sm border border-white/20"> <span>ENGLISH</span></button></li>
-                                <li><button onclick="setLanguage('zh')" class="w-full flex items-center space-x-3 px-4 py-3 hover:bg-[#1b3b5f]"><img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Flag_of_the_People%27s_Republic_of_China.svg" class="w-5 h-[14px] object-cover rounded-sm border border-white/20"> <span>CHINESE</span></button></li>
-                                <li><button onclick="setLanguage('ja')" class="w-full flex items-center space-x-3 px-4 py-3 hover:bg-[#1b3b5f]"><img src="https://upload.wikimedia.org/wikipedia/en/9/9e/Flag_of_Japan.svg" class="w-5 h-[14px] object-cover rounded-sm border border-white/20"> <span>JAPANESE</span></button></li>
-                                <li><button onclick="setLanguage('id')" class="w-full flex items-center space-x-3 px-4 py-3 hover:bg-[#1b3b5f]"><img src="https://upload.wikimedia.org/wikipedia/commons/9/9f/Flag_of_Indonesia.svg" class="w-5 h-[14px] object-cover rounded-sm border border-white/20"> <span>INDONESIA</span></button></li>
-                            </ul>
+        <!-- Audio -->
+        <audio id="bg-audio" autoplay loop muted>
+            <source src="assets/audio/phh_corpvideo_21_nov.mp3" type="audio/mpeg" />
+        </audio>
+
+        <!-- Floating Button -->
+        <button id="mute-btn"
+                class="z-50 fixed bottom-20 right-7 w-12 h-12 rounded-full bg-white/20 backdrop-blur-lg flex items-center justify-center shadow-lg hover:bg-white/30 transition duration-300">
+        </button>
+
+        <!-- Video Section -->
+        <section class="relative overflow-hidden | w-full h-full   sm:pt-20 pt-10">
+            <!-- Carousel container -->
+            <div id="carousel-track" class="flex w-full h-full transition-transform duration-700 ease-in-out ">
+                <video class="w-full h-full object-cover flex-shrink-0" src="/assets/video/video_1.mp4" muted autoplay
+                       playsinline></video>
+                <video class="w-full h-full object-cover flex-shrink-0" src="/assets/video/video_2.mp4" muted autoplay
+                       playsinline></video>
+                <video class="w-full h-full object-cover flex-shrink-0" src="/assets/video/video_3.mp4" muted autoplay
+                       playsinline></video>
+                <video class="w-full h-full object-cover flex-shrink-0" src="/assets/video/video_4.mp4" muted autoplay
+                       playsinline></video>
+                <video class="w-full h-full object-cover flex-shrink-0" src="/assets/video/video_5.mp4" muted autoplay
+                       playsinline></video>
+            </div>
+            <!-- Overlay gelap -->
+            <!-- <div class="absolute inset-0 bg-black bg-opacity-40"></div> -->
+
+            <!-- Dot Navigation -->
+            <div class="z-20 flex gap-2 absolute bottom-14 left-52 transform -translate-x-1/2 ">
+                <div id="dot-container" class="relative flex items-center gap-2">
+                    <button class="flex items-center justify-center relative z-10 w-8 h-8 dot " data-index="0">
+                        <span class="w-1 h-1 rounded-full bg-white hover:bg-white transition duration-200 block"></span>
+                    </button>
+                    <button class="flex items-center justify-center relative z-10 w-8 h-8 dot " data-index="1">
+                        <span class="w-1 h-1 rounded-full bg-white/60 hover:bg-white transition duration-200 block"></span>
+                    </button>
+                    <button class="flex items-center justify-center relative z-10 w-8 h-8 dot " data-index="2">
+                        <span class="w-1 h-1 rounded-full bg-white/60 hover:bg-white transition duration-200 block"></span>
+                    </button>
+                    <button class="flex items-center justify-center relative z-10 w-8 h-8 dot " data-index="3">
+                        <span class="w-1 h-1 rounded-full bg-white/60 hover:bg-white transition duration-200 block"></span>
+                    </button>
+                    <button class="flex items-center justify-center relative z-10 w-8 h-8 dot " data-index="4">
+                        <span class="w-1 h-1 rounded-full bg-white/60 hover:bg-white transition duration-200 block"></span>
+                    </button>
+                    <!-- Outer ring -->
+                    <div id="inner-circle"
+                         class="absolute w-8 h-8 border border-white rounded-full pointer-events-none transition-transform duration-300 z-0"
+                         style="left:0;top:0;"></div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Us Section: gambar anniversary resmi tampil PENUH (logo PHH + badge 'NN YEARS SINCE 1975'),
+       otomatis ganti tiap tahun (Juli) via data-anniv-img di script.js -->
+        <section class="relative w-full bg-navBlue">
+            <div class="relative w-full">
+                <img src="/assets/img/aboutus_new.png" alt="PHH — years since 1975"
+                     class="block w-full h-auto">
+                <h1 class="absolute z-10 top-3 md:top-10 left-3 lg:left-16 text-[clamp(1.375rem,6vw,2.25rem)] text-navBlue font-bold"
+                    data-i18n="home_about_title">ABOUT US</h1>
+
+                <!-- 51 years badge, MOBILE ONLY - shown here instead of on the card below.
+                     Hidden on desktop (md and up) via .anniv-badge-about CSS rule.
+                     Scoped to THIS div only (image height), not the description below,
+                     so it can never overlap the paragraph text. -->
+                <div class="anniv-badge-about pointer-events-none select-none">
+                    <div class="anniv-badge__poster">
+                        <div class="anniv-badge__row">
+                            <div class="anniv-badge__col5">
+                                <div class="anniv-badge__5" data-anniv-first>5</div>
+                                <div class="anniv-badge__since" data-anniv-since-word>SINCE</div>
+                            </div>
+                            <div class="anniv-badge__stack">
+                                <div class="anniv-badge__1" data-anniv-last>1</div>
+                                <div class="anniv-badge__years">YEARS</div>
+                                <div class="anniv-badge__founded" data-anniv-founded-word>1975</div>
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
 
-            <!--  Burger -->
-            <button id="mobileMenuToggle" class="py-4 md:hidden">
-                <i class="fa-solid fa-bars text-lg"></i>
-            </button>
-        </div>
-        <!-- mobile navbar -->
-        <div id="mobileMenu" class="max-h-0 relative w-full  top-18 bg-[#1C3D69] overflow-hidden  duration-500">
-            <ul class=" w-full m:text-base text-sm">
-                <li><a class="py-3 px-4 w-full block bg-[#132a47]/0 hover:bg-[#132a47]" href="/src/html/about.html"
-                        data-i18n="nav_about">About</a></li>
-                <!-- Products mobile nav -->
-                <li class="dropdown-group hover:bg-[#132a47] duration-100">
-                    <a class="py-3 px-4 w-full block flex justify-between items-center cursor-pointer dropdown-toggle">
-                        <span data-i18n="nav_products">Products</span>
-                        <span class="angle-up inline"><i class="fa-solid fa-angle-up"></i></span>
-                        <span class="angle-down hidden"><i class="fa-solid fa-angle-down"></i></span>
-                    </a>
-                    <ul class="dropdown-content overflow-hidden max-h-0 transition-all duration-300">
-                        <li><a class="py-3 pr-4 pl-10 hover:pl-14 duration-200 w-full block text-white/80 m:text-base text-sm"
-                                href="/src/html/hakudo.html">Hakudo</a></li>
-                        <li><a class="py-3 pr-4 pl-10 hover:pl-14 duration-200 w-full block text-white/80 m:text-base text-sm"
-                                href="/src/html/nipponKoshuha.html">Nippon Koshuha Steel</a></li>
-                        <li><a class="py-3 pr-4 pl-10 hover:pl-14 duration-200 w-full block text-white/80 m:text-base text-sm"
-                                href="/src/html/globalLeader.html">Global Leader Carbon
-                                Material</a></li>
-                        <li><a class="py-3 pr-4 pl-10 hover:pl-14 duration-200 w-full block text-white/80 m:text-base text-sm"
-                                href="/src/html/metalProduct.html">Metal
-                                Material</a></li>
-                        <li><a class="py-3 pr-4 pl-10 hover:pl-14 duration-200 w-full block text-white/80 m:text-base text-sm"
-                                href="/src/html/mypu3.html">MyPU3 Access App</a></li>
-                    </ul>
-                </li>
-
-                <!-- Services mobile nav -->
-                <li class="dropdown-group bg-[#1C3D69] hover:bg-[#132a47] h-full">
-                    <a class="dropdown-toggle py-3 px-4 w-full block flex justify-between items-center text-sm sm:text-base cursor-pointer">
-                        <span data-i18n="nav_services">Services</span>
-                        <span class="angle-up inline"><i class="fa-solid fa-angle-up"></i></span>
-                        <span class="angle-down hidden"><i class="fa-solid fa-angle-down"></i></span>
-                    </a>
-                    <ul class="dropdown-content relative max-h-0 overflow-hidden transition-all duration-300 bg-[#1C3D69]">
-                        <!-- Malaysia -->
-                        <li class="bg-[#132a47] z-10 relative">
-                            <button onclick="window.location.href='/src/html/machineData.html'"
-                                class="py-3 pl-8 w-full flex justify-between items-center text-sm sm:text-base text-white">
-                                <span class="flex items-center"><span data-i18n="nav_malaysia">Malaysia</span> <img class="w-7 ml-3"
-                                        src="https://upload.wikimedia.org/wikipedia/commons/6/66/Flag_of_Malaysia.svg"
-                                        alt=""></span>
-                            </button>
-                            <ul class="h-full bg-[#132a47] w-full transition-all duration-300 pl-12 text-xs">
-                                <li><a href="/src/html/machineData.html#LaserCutting" class="block py-2 text-white/70" data-i18n="md_laser_cutting">Laser Cutting</a></li>
-                                <li><a href="/src/html/machineData.html#CncGantry" class="block py-2 text-white/70" data-i18n="md_cnc_gantry">CNC Gantry Plasma Flame Cutting</a></li>
-                                <li><a href="/src/html/machineData.html#AluminiumCutting" class="block py-2 text-white/70" data-i18n="md_aluminium_cutting">Aluminium Cutting and Milling</a></li>
-                                <li><a href="/src/html/machineData.html#BandsawMachine" class="block py-2 text-white/70" data-i18n="md_bandsaw_machine">Bandsaw Machine</a></li>
-                                <li><a href="/src/html/machineData.html#ManualCut" class="block py-2 text-white/70" data-i18n="md_manual_cut">Manual Cut</a></li>
-                                <li><a href="/src/html/machineData.html#Milling" class="block py-2 text-white/70" data-i18n="md_milling">Milling</a></li>
-                                <li><a href="/src/html/machineData.html#RoughGrinding" class="block py-2 text-white/70" data-i18n="md_rough_grinding">Rough Grinding</a></li>
-                                <li><a href="/src/html/machineData.html#CncMachining" class="block py-2 text-white/70" data-i18n="md_cnc_machining">CNC Machining</a></li>
-                                <li><a href="/src/html/machineData.html#SurfaceGrinding" class="block py-2 text-white/70" data-i18n="md_surface_grinding">Surface Grinding</a></li>
-                                <li><a href="/src/html/machineData.html#Logistic" class="block py-2 text-white/70" data-i18n="md_logistic">Logistics</a></li>
-                                <li><a href="/src/html/machineData.html#Others" class="block py-2 text-white/70" data-i18n="md_others">Others</a></li>
-                            </ul>
-                        </li>
-                        <!-- Indonesia -->
-                        <li class="bg-[#132a47] z-10 relative">
-                            <button onclick="window.location.href='/src/html/machineDataIndo.html'"
-                                class="py-3 pl-8 w-full flex justify-between items-center text-sm sm:text-base text-white">
-                                <span class="flex items-center"><span data-i18n="nav_indonesia">Indonesia</span><img class="w-7 ml-3"
-                                        src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Flag_of_Indonesia.svg/800px-Flag_of_Indonesia.svg.png"
-                                        alt=""></span>
-                            </button>
-                            <ul class="h-full bg-[#132a47] w-full transition-all duration-300 pl-12 text-xs">
-                                <li><a href="/src/html/machineDataIndo.html#CncGantry" class="block py-2 text-white/70" data-i18n="mdi_cnc_gantry">CNC Gantry Plasma Flame Cutting</a></li>
-                                <li><a href="/src/html/machineDataIndo.html#Aluminium" class="block py-2 text-white/70" data-i18n="mdi_aluminium_cutting">Aluminium Cutting and Milling</a></li>
-                                <li><a href="/src/html/machineDataIndo.html#Bandsaw" class="block py-2 text-white/70" data-i18n="mdi_bandsaw_machine">Bandsaw Machine</a></li>
-                                <li><a href="/src/html/machineDataIndo.html#ManualCut" class="block py-2 text-white/70" data-i18n="mdi_manual_cut">Manual Cut</a></li>
-                                <li><a href="/src/html/machineDataIndo.html#Milling" class="block py-2 text-white/70" data-i18n="mdi_milling">Milling</a></li>
-                                <li><a href="/src/html/machineDataIndo.html#CNCMachining" class="block py-2 text-white/70" data-i18n="mdi_cnc_machining">CNC Machining</a></li>
-                                <li><a href="/src/html/machineDataIndo.html#Surface" class="block py-2 text-white/70" data-i18n="mdi_surface_grinding">Surface Grinding</a></li>
-                            </ul>
-                        </li>
-                    </ul>
-                </li>
-
-                <li><a class="py-3 px-4 w-full block bg-[#132a47]/0 hover:bg-[#132a47] m:text-base text-sm" href=""
-                        data-i18n="nav_events_news">Events & News</a></li>
-                <li><a class="py-3 px-4 w-full block bg-[#132a47]/0 hover:bg-[#132a47] m:text-base text-sm"
-                        href="/src/html/contact.html" data-i18n="nav_contact">Contact</a></li>
-
-                <!-- Language mobile nav -->
-                <li class="dropdown-group hover:bg-[#132a47] duration-100 border-t border-white/10">
-                    <a class="py-3 px-4 w-full block flex justify-between items-center cursor-pointer dropdown-toggle">
-                        <div class="flex items-center space-x-2">
-                            <i class="fa-solid fa-globe"></i>
-                            <span>Language: <span id="mobile-current-lang-display"
-                                    class="uppercase font-medium">EN</span></span>
-                        </div>
-                        <span class="angle-up inline"><i class="fa-solid fa-angle-up"></i></span>
-                        <span class="angle-down hidden"><i class="fa-solid fa-angle-down"></i></span>
-                    </a>
-                    <ul class="dropdown-content overflow-hidden max-h-0 transition-all duration-300">
-                        <li><button onclick="setLanguage('ms');" class="py-3 pr-4 pl-10 hover:pl-14 duration-200 w-full flex items-center space-x-3 block text-white/80 m:text-base text-sm"><img src="https://upload.wikimedia.org/wikipedia/commons/6/66/Flag_of_Malaysia.svg" class="w-5 h-[14px] object-cover rounded-sm border border-white/20"> <span class="whitespace-nowrap">BAHASA MALAYSIA</span></button></li>
-                        <li><button onclick="setLanguage('en');" class="py-3 pr-4 pl-10 hover:pl-14 duration-200 w-full flex items-center space-x-3 block text-white/80 m:text-base text-sm"><img src="https://upload.wikimedia.org/wikipedia/en/a/ae/Flag_of_the_United_Kingdom.svg" class="w-5 h-[14px] object-cover rounded-sm border border-white/20"> <span>ENGLISH</span></button></li>
-                        <li><button onclick="setLanguage('zh');" class="py-3 pr-4 pl-10 hover:pl-14 duration-200 w-full flex items-center space-x-3 block text-white/80 m:text-base text-sm"><img src="https://upload.wikimedia.org/wikipedia/commons/f/fa/Flag_of_the_People%27s_Republic_of_China.svg" class="w-5 h-[14px] object-cover rounded-sm border border-white/20"> <span>CHINESE</span></button></li>
-                        <li><button onclick="setLanguage('ja');" class="py-3 pr-4 pl-10 hover:pl-14 duration-200 w-full flex items-center space-x-3 block text-white/80 m:text-base text-sm"><img src="https://upload.wikimedia.org/wikipedia/en/9/9e/Flag_of_Japan.svg" class="w-5 h-[14px] object-cover rounded-sm border border-white/20"> <span>JAPANESE</span></button></li>
-                        <li><button onclick="setLanguage('id');" class="py-3 pr-4 pl-10 hover:pl-14 duration-200 w-full flex items-center space-x-3 block text-white/80 m:text-base text-sm"><img src="https://upload.wikimedia.org/wikipedia/commons/9/9f/Flag_of_Indonesia.svg" class="w-5 h-[14px] object-cover rounded-sm border border-white/20"> <span>INDONESIA</span></button></li>
-                    </ul>
-                </li>
-            </ul>
-        </div>
-    </nav>
-
-    <!-- Whats App Icon -->
-    <a href="https://wa.link/s20edj" target="_blank" class="fixed bottom-7 right-7 | z-50">
-        <img src="/assets/img/whatsapp-icon.png" alt="" class="w-10">
-    </a>
-
-    <!-- Audio -->
-    <audio id="bg-audio" autoplay loop muted>
-        <source src="assets/audio/phh_corpvideo_21_nov.mp3" type="audio/mpeg" />
-    </audio>
-
-    <!-- Floating Button -->
-    <button id="mute-btn"
-        class="z-50 fixed bottom-20 right-7 w-12 h-12 rounded-full bg-white/20 backdrop-blur-lg flex items-center justify-center shadow-lg hover:bg-white/30 transition duration-300">
-    </button>
-
-    <!-- Video Section -->
-    <section class="relative overflow-hidden | w-full h-full   sm:pt-20 pt-10">
-        <!-- Carousel container -->
-        <div id="carousel-track" class="flex w-full h-full transition-transform duration-700 ease-in-out ">
-            <video class="w-full h-full object-cover flex-shrink-0" src="/assets/video/video_1.mp4" muted autoplay
-                playsinline></video>
-            <video class="w-full h-full object-cover flex-shrink-0" src="/assets/video/video_2.mp4" muted autoplay
-                playsinline></video>
-            <video class="w-full h-full object-cover flex-shrink-0" src="/assets/video/video_3.mp4" muted autoplay
-                playsinline></video>
-            <video class="w-full h-full object-cover flex-shrink-0" src="/assets/video/video_4.mp4" muted autoplay
-                playsinline></video>
-            <video class="w-full h-full object-cover flex-shrink-0" src="/assets/video/video_5.mp4" muted autoplay
-                playsinline></video>
-        </div>
-        <!-- Overlay gelap -->
-        <!-- <div class="absolute inset-0 bg-black bg-opacity-40"></div> -->
-
-        <!-- Dot Navigation -->
-        <div class="z-20 flex gap-2 absolute bottom-14 left-52 transform -translate-x-1/2 ">
-            <div id="dot-container" class="relative flex items-center gap-2">
-                <button class="flex items-center justify-center relative z-10 w-8 h-8 dot " data-index="0">
-                    <span class="w-1 h-1 rounded-full bg-white hover:bg-white transition duration-200 block"></span>
-                </button>
-                <button class="flex items-center justify-center relative z-10 w-8 h-8 dot " data-index="1">
-                    <span class="w-1 h-1 rounded-full bg-white/60 hover:bg-white transition duration-200 block"></span>
-                </button>
-                <button class="flex items-center justify-center relative z-10 w-8 h-8 dot " data-index="2">
-                    <span class="w-1 h-1 rounded-full bg-white/60 hover:bg-white transition duration-200 block"></span>
-                </button>
-                <button class="flex items-center justify-center relative z-10 w-8 h-8 dot " data-index="3">
-                    <span class="w-1 h-1 rounded-full bg-white/60 hover:bg-white transition duration-200 block"></span>
-                </button>
-                <button class="flex items-center justify-center relative z-10 w-8 h-8 dot " data-index="4">
-                    <span class="w-1 h-1 rounded-full bg-white/60 hover:bg-white transition duration-200 block"></span>
-                </button>
-                <!-- Outer ring -->
-                <div id="inner-circle"
-                    class="absolute w-8 h-8 border border-white rounded-full pointer-events-none transition-transform duration-300 z-0"
-                    style="left:0;top:0;"></div>
-            </div>
-        </div>
-    </section>
-
-    <!-- About Us Section: gambar anniversary resmi tampil PENUH (logo PHH + badge 'NN YEARS SINCE 1975'),
-         otomatis ganti tiap tahun (Juli) via data-anniv-img di script.js -->
-    <section class="relative w-full bg-navBlue">
-        <div class="relative w-full">
-            <img data-anniv-img src="/assets/img/anniv-51.jpg" alt="PHH — years since 1975"
-                class="block w-full h-auto">
-            <h1 class="absolute z-10 top-6 md:top-10 left-6 lg:left-16 text-3xl md:text-4xl text-navBlue font-bold"
-                data-i18n="home_about_title">ABOUT US</h1>
-
-            <!-- Deskripsi: desktop = kotak overlay kiri-bawah pada gambar; mobile = blok di bawah gambar -->
+            <!-- Deskripsi: desktop = kotak overlay kiri-bawah pada gambar (absolute relatif ke <section>);
+                 mobile = blok di bawah gambar (block flow biasa, sekarang di LUAR div gambar). -->
             <div
                 class="bg-navBlue w-full md:w-[650px] py-3 px-4 lg:pl-16 sm:pl-10 text-white/80 font-light text-sm md:absolute md:bottom-5 md:left-0 md:z-10">
                 <p data-i18n="home_about_desc">In an ever-evolving landscape of industries reliant on metal products,
@@ -394,428 +416,456 @@
                     unwavering commitment to delivering top-notch metal products, services, and solutions, has not only
                     weathered the test of time but has also evolved into a global force to be reckoned with.</p>
             </div>
-        </div>
-    </section>
+        </section>
 
-    <!-- Menu on Section = 8Page -->
-    <section class="grid md:grid-cols-5 grid-flow-cols-1 w-full md:h-screen  h-auto bg-navBlue">
-        <!-- number 1 -> 50 years = 1Page -->
-        <a href="/src/html/about.html" class="relative overflow-hidden group md:h-full h-[300px]">
-            <!-- Auto ganti per tahun. Isi PENUH kolom (object-cover, tanpa bingkai).
-                 Mobile: gambar landscape. Desktop kolom tinggi: crop PORTRAIT (anniv-<n>-p.jpg). -->
-            <img class="w-full h-full object-cover object-[85%_center] md:hidden" data-anniv-img
-                src="/assets/img/anniv-51.jpg" alt="PHH — years since 1975">
-            <img class="w-full h-full object-cover object-[78%_center] hidden md:block" data-anniv-tile
-                src="/assets/img/anniv-51-p.jpg" alt="PHH — years since 1975">
-            <div
-                class="absolute flex justify-center items-center inset-0 opacity-0 group-hover:opacity-100 duration-100 bg-black/60">
-                <div class="w-[200px] text-center text-white">
-                    <p>A HISTORY OF STEEL, FORGED IN EXCELLENCE</p>
-                    <i class="mt-2 fa-solid fa-arrow-right  text-xl rotate-0  duration-200"></i>
-                </div>
-            </div>
-        </a>
+        <!-- Menu on Section = 8Page -->
+        <section class="grid md:grid-cols-5 grid-flow-cols-1 w-full md:h-screen  h-auto bg-navBlue">
+            <!-- number 1 -> 50 years = 1Page -->
 
-        <!-- number 2 -> hakudo What we have, nippon Koshuha, global Leader, metal Product = 4Page -->
-        <div class="flex flex-col h-full ">
-            <!-- Hakudo | what we have -->
-            <a href="/src/html/hakudo.html"
-                class="cursor-pointer group relative w-full md:h-[180px] h-[300px] md:border-[0.25px] border-none md:border-white ">
-                <div
-                    class="absolute flex justify-center items-center inset-0 opacity-0 group-hover:opacity-100 duration-100 bg-black/60">
-                    <div class="w-[200px] text-center text-white">
-                        <p>HAKUDO</p>
-                        <i class="mt-2 fa-solid fa-arrow-right  text-xl rotate-0  duration-200"></i>
+
+            <!-- Existing card, with the badge layer inserted after the images and before the hover overlay -->
+            <a href="/src/html/about.html" class="hidden md:block relative overflow-hidden group md:h-full h-[300px]">
+                <!-- Auto ganti per tahun. Isi PENUH kolom (object-cover, tanpa bingkai).
+                     Mobile: gambar landscape. Desktop kolom tinggi: crop PORTRAIT (anniv-<n>-p.jpg). -->
+                <img class="w-full h-full object-cover object-[85%_center] md:hidden" data-anniv-img
+                     src="/assets/img/company-bgv3.png" alt="PHH — years since 1975">
+                <img class="w-full h-full object-cover object-right hidden md:block" data-anniv-tile
+                     src="/assets/img/company-bgv3.png" alt="PHH — years since 1975">
+
+                <!-- Logo -->
+                <div class="absolute inset-0 pointer-events-none select-none anniv-logo">
+                    <div class="anniv-logo__logo">
+                        <img src="/assets/img/PHHLOGO3D.png">
                     </div>
                 </div>
-                <h1 class="absolute flex justify-center items-start pt-3 w-full inset-0 text-center lg:text-xl text-lg text-navBlue tracking-widest leading-snug"
-                    data-i18n="home_what_we_have">
-                    WHAT WE HAVE</h1>
-                <img class="w-full h-full object-cover object-[0%_100%]" src="/assets/img/menu-21.jpeg" alt="">
-            </a>
 
-            <!-- Nippon Koshuha -->
-            <a href="/src/html/nipponKoshuha.html"
-                class="relative w-full md:h-[200px] sm:h-[300px] h-auto overflow-hidden group md:border-[0.25px] border-none md:border-white  ">
-                <img class="object-cover w-full h-full md:object-[0%_center] object-[50%_0%] "
-                    src="/assets/img/nippon kosuha steel22.png" alt="">
+                <!-- 51 years badge, sits in front of the image, behind the hover text -->
+                <div class="absolute inset-0 pointer-events-none select-none anniv-badge">
+                    <div class="anniv-badge__poster">
+                        <div class="anniv-badge__row">
+                            <div class="anniv-badge__col5">
+                                <div class="anniv-badge__5" data-anniv-first>5</div>
+                                <div class="anniv-badge__since" data-anniv-since-word>SINCE</div>
+                            </div>
+                            <div class="anniv-badge__stack">
+                                <div class="anniv-badge__1" data-anniv-last>1</div>
+                                <div class="anniv-badge__years">YEARS</div>
+                                <div class="anniv-badge__founded" data-anniv-founded-word>1975</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
                 <div
                     class="absolute flex justify-center items-center inset-0 opacity-0 group-hover:opacity-100 duration-100 bg-black/60">
                     <div class="w-[200px] text-center text-white">
-                        <p>NIPPON KOSHUHA STEEL</p>
+                        <p>A HISTORY OF STEEL, FORGED IN EXCELLENCE</p>
                         <i class="mt-2 fa-solid fa-arrow-right  text-xl rotate-0  duration-200"></i>
                     </div>
                 </div>
             </a>
 
-            <!-- Global Leader -->
-            <a href="/src/html/globalLeader.html"
-                class="relative w-full md:h-[230px] sm:h-[300px] h-auto group overflow-hidden md:border-[0.25px] border-none md:border-white   ">
-                <img class="object-cover w-full h-full object-[0%_100%]" src="/assets/img/menu-23.jpeg" alt="">
+            <!-- number 2 -> hakudo What we have, nippon Koshuha, global Leader, metal Product = 4Page -->
+            <div class="flex flex-col h-full ">
+                <!-- Hakudo | what we have -->
+                <a href="/src/html/hakudo.html"
+                   class="cursor-pointer group relative w-full md:h-[180px] h-[300px] md:border-[0.25px] border-none md:border-white ">
+                    <div
+                        class="absolute flex justify-center items-center inset-0 opacity-0 group-hover:opacity-100 duration-100 bg-black/60">
+                        <div class="w-[200px] text-center text-white">
+                            <p>HAKUDO</p>
+                            <i class="mt-2 fa-solid fa-arrow-right  text-xl rotate-0  duration-200"></i>
+                        </div>
+                    </div>
+                    <h1 class="absolute flex justify-center items-start pt-3 w-full inset-0 text-center lg:text-xl text-lg text-navBlue tracking-widest leading-snug"
+                        data-i18n="home_what_we_have">
+                        WHAT WE HAVE</h1>
+                    <img class="w-full h-full object-cover object-[0%_100%]" src="/assets/img/menu-21.jpeg" alt="">
+                </a>
+
+                <!-- Nippon Koshuha -->
+                <a href="/src/html/nipponKoshuha.html"
+                   class="relative w-full md:h-[200px] sm:h-[300px] h-auto overflow-hidden group md:border-[0.25px] border-none md:border-white  ">
+                    <img class="object-cover w-full h-full md:object-[0%_center] object-[50%_0%] "
+                         src="/assets/img/nippon kosuha steel22.png" alt="">
+                    <div
+                        class="absolute flex justify-center items-center inset-0 opacity-0 group-hover:opacity-100 duration-100 bg-black/60">
+                        <div class="w-[200px] text-center text-white">
+                            <p>NIPPON KOSHUHA STEEL</p>
+                            <i class="mt-2 fa-solid fa-arrow-right  text-xl rotate-0  duration-200"></i>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Global Leader -->
+                <a href="/src/html/globalLeader.html"
+                   class="relative w-full md:h-[230px] sm:h-[300px] h-auto group overflow-hidden md:border-[0.25px] border-none md:border-white   ">
+                    <img class="object-cover w-full h-full object-[0%_100%]" src="/assets/img/menu-23.jpeg" alt="">
+                    <div
+                        class="absolute flex justify-center items-center inset-0 opacity-0 group-hover:opacity-100 duration-100 bg-black/60">
+                        <div class="w-[200px] text-center text-white">
+                            <p>GLOBAL LEADER CARBON MATERIALS</p>
+                            <i class="mt-2 fa-solid fa-arrow-right  text-xl rotate-0  duration-200"></i>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Metal Product -->
+                <a href="/src/html/metalProduct.html"
+                   class="relative w-full group md:flex-1 flex-none overflow-hidden md:border-[0.25px] border-none md:border-white md:h-auto h-[300px]">
+                    <img class="object-cover w-full h-full object-[0%_center]" src="/assets/img/metalproducts-img2.png"
+                         alt="">
+                    <div
+                        class="absolute flex justify-center items-center inset-0 opacity-0 group-hover:opacity-100 duration-100 bg-black/60">
+                        <div class="w-[200px] text-center text-white">
+                            <p>METAL PRODUCTS</p>
+                            <i class="mt-2 fa-solid fa-arrow-right  text-xl rotate-0  duration-200"></i>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Number 3 -> What we do, Milling, Grinding-Packaging = 1page  -->
+            <div class="flex flex-col">
+
+                <!-- What we do -->
+                <a href="/src/html/machineData.html#cutting"
+                   class="relative w-full md:h-[250px] h-[300px] group md:border-[0.25px] border-none md:border-white  ">
+                    <h1 class="absolute flex md:justify-center justify-start md:pl-0 pl-4 items-start pt-3 w-full inset-0 text-center lg:text-xl md:text-lg text-xl text-white tracking-widest leading-snug"
+                        data-i18n="home_what_we_do">
+                        WHAT WE DO</h1>
+                    <img class="object-cover w-full h-full object-[50%_100%]" src="/assets/img/menu-31.png" alt="">
+                    <div
+                        class="absolute flex justify-center items-center inset-0 opacity-0 group-hover:opacity-100 duration-100 bg-black/60">
+                        <div class="w-[200px] text-center text-white">
+                            <p>MACHINE DATA & WORKING CAPACITY</p>
+                            <i class="mt-2 fa-solid fa-arrow-right  text-xl rotate-0  duration-200"></i>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- MIlling -->
+                <a href="/src/html/machineData.html#milling"
+                   class="relative w-full md:flex-1 flex-none md:h-auto h-[300px] group md:border-[0.25px] border-none md:border-white ">
+                    <img class="object-cover w-full h-full object-[50%_100%]" src="/assets/img/milling-img.png" alt="">
+                    <div
+                        class="absolute flex justify-center items-center inset-0 opacity-0 group-hover:opacity-100 duration-100 bg-black/60">
+                        <div class="w-[200px] text-center text-white">
+                            <p>MILLING</p>
+                            <i class="mt-2 fa-solid fa-arrow-right  text-xl rotate-0  duration-200"></i>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Grinding-Packaging -->
+                <a href="/src/html/machineData.html#grinding"
+                   class="relative w-full h-[260px] group md:border-[0.25px] border-none md:border-white ">
+                    <img class="object-cover w-full h-full md:object-[50%_100%] object-[50%_40%]"
+                         src="/assets/img/menu-33.png" alt="">
+                    <div
+                        class="absolute flex justify-center items-center inset-0 opacity-0 group-hover:opacity-100 duration-100 bg-black/60">
+                        <div class="w-[200px] text-center text-white">
+                            <p>GRINDING</p>
+                            <i class="mt-2 fa-solid fa-arrow-right  text-xl rotate-0  duration-200"></i>
+                        </div>
+                    </div>
+                </a>
+            </div>
+
+            <!-- Number 4 -> Aerospacec Division = 1Page -->
+            <a href="/src/html/aerospace.html"
+               class="relative flex flex-col group md:border-[0.25px] border-none md:border-white  md:h-full h-[300px]">
+                <h1 class="absolute flex md:justify-center justify-start md:pl-0 pl-4 items-start pt-3 w-full inset-0 text-center lg:text-xl md:text-base sm:text-2xl text-xl text-white tracking-widest leading-snug"
+                    data-i18n="home_aerospace_div">
+                    AEROSPACE DIVISION</h1>
+                <img class="w-full h-full object-cover md:object-[50%_100%] object-[50%_100%]" src="/assets/img/menu-4.jpg"
+                     alt="">
+
                 <div
                     class="absolute flex justify-center items-center inset-0 opacity-0 group-hover:opacity-100 duration-100 bg-black/60">
                     <div class="w-[200px] text-center text-white">
-                        <p>GLOBAL LEADER CARBON MATERIALS</p>
+                        <p>AEROSPACE
+                            DIVISION</p>
                         <i class="mt-2 fa-solid fa-arrow-right  text-xl rotate-0  duration-200"></i>
                     </div>
                 </div>
             </a>
 
-            <!-- Metal Product -->
-            <a href="/src/html/metalProduct.html"
-                class="relative w-full group md:flex-1 flex-none overflow-hidden md:border-[0.25px] border-none md:border-white md:h-auto h-[300px]">
-                <img class="object-cover w-full h-full object-[0%_center]" src="/assets/img/metalproducts-img2.png"
-                    alt="">
+            <!-- Number 5 -> SmartWareHouse = 1Page -->
+            <a href="/src/html/smartWareHouse.html"
+               class="relative group md:border-[0.25px] border-none md:border-white  md:h-full h-[300px]">
+                <div
+                    class="absolute flex md:justify-center justify-start items-start lg:pt-5 pt-8 w-full xl2:pl-0 pl-4 pr-1 inset-0 tracking-widest">
+                    <ol class="list-disc list-inside md:text-sm sm:text-xl text-base text-white text-start leading-snug">
+                        <li data-i18n="home_smart_warehouse">SMART WAREHOUSE</li>
+                        <li data-i18n="home_vendor_inventory">VENDOR-MANAGED INVENTORY</li>
+                    </ol>
+                </div>
+                <img class="w-full h-full object-cover md:object-[60%_100%] object-[50%_0%]"
+                     src="/assets/img/smartwarehouse-img.png" alt="">
                 <div
                     class="absolute flex justify-center items-center inset-0 opacity-0 group-hover:opacity-100 duration-100 bg-black/60">
                     <div class="w-[200px] text-center text-white">
-                        <p>METAL PRODUCTS</p>
+                        <p>SMART WAREHOUSE, VENDOR-MANAGED INVENTORY</p>
                         <i class="mt-2 fa-solid fa-arrow-right  text-xl rotate-0  duration-200"></i>
                     </div>
                 </div>
             </a>
+        </section>
+
+        <!-- Certificate Section -->
+        <section class="w-full  mx-auto px-4 py-32 bg-white">
+
+            <!-- title -->
+            <div class="flex justify-center items-center w-full mb-14">
+                <h3 class="text-2xl text-navBlue tracking-widest" data-i18n="certifications_title">CERTIFICATIONS</h3>
+            </div>
+
+            <!-- Certificate List -->
+            <div class="flex flex-col md:flex-row flex-wrap justify-center items-center gap-y-12 gap-x-14 xl:gap-x-52">
+
+                <!-- Sertifikat AS9100D -->
+                <button class="open-popup flex flex-col items-center text-end w-[300px] bg-white p-1"
+                        data-img='["/assets/img/novostar2015-img.png","/assets/img/novostar2016-img.png"]'
+                        data-pdf='["/assets/pdf/NovaStar2015-Certificate.pdf","/assets/pdf/NovaStar2016-Certificate.pdf"]'>
+                    <img src="/assets/img/AS9100D-img.png" alt="AS9100D Certificate" class="  ">
+                    <h3 class="mt-5 font-medium text-2xl text-[#002E5F]">AS 9100:2016</h3>
+                </button>
+
+                <!-- GCL International -->
+                <button class="open-popup flex flex-col items-center text-center w-[300px] bg-white p-1"
+                        data-img='["/assets/img/gcl2015-img.png", "/assets/img/gcl2015-img-no2.png"]'
+                        data-pdf='["/assets/pdf/GCL-Certificate.pdf", "/assets/pdf/SERTIFIKAT-ISO9001-PTPRO-TECH-TOOL-AND-DIE.pdf"]'>
+                    <img src="/assets/img/CGL-img.png" alt="GCL Certificate" class=" ">
+                    <h3 class="mt-5 font-medium text-2xl text-[#005097]">ISO 9001:2015</h3>
+                </button>
+            </div>
+        </section>
+
+        <!-- pop up Certificate before Download -->
+        <div id="popup" onclick="closePopup()"
+             class="fixed hidden flex justify-center items-center z-50 inset-0 bg-black/50">
+
+            <div onclick="event.stopPropagation()" class="p-5 bg-black/60">
+                <div class="overflow-x-scroll md:w-auto w-80 h-auto">
+                    <div id="popup-content" class="flex items-center space-x-5 mb-5 w-max">
+                        <!-- Gambar akan dimasukkan lewat JavaScript -->
+                    </div>
+                </div>
+
+                <div id="popup-buttons" class="flex flex-wrap justify-center items-center gap-5">
+                    <!-- Tombol download juga dari JavaScript -->
+                </div>
+                <div class="w-full mt-3 text-center">
+                    <button onclick="closePopup()"
+                            class="text-white/80 hover:text-white/40 text-lg underline">close</button>
+                </div>
+            </div>
         </div>
 
-        <!-- Number 3 -> What we do, Milling, Grinding-Packaging = 1page  -->
-        <div class="flex flex-col">
+        <!-- Footer Section -->
+        <footer class=" lg:px-16 md:px-10 px-4 py-7 text-xs font-light text-white  bg-navBlue ">
 
-            <!-- What we do -->
-            <a href="/src/html/machineData.html#cutting"
-                class="relative w-full md:h-[250px] h-[300px] group md:border-[0.25px] border-none md:border-white  ">
-                <h1 class="absolute flex md:justify-center justify-start md:pl-0 pl-4 items-start pt-3 w-full inset-0 text-center lg:text-xl md:text-lg text-xl text-white tracking-widest leading-snug"
-                    data-i18n="home_what_we_do">
-                    WHAT WE DO</h1>
-                <img class="object-cover w-full h-full object-[50%_100%]" src="/assets/img/menu-31.png" alt="">
+            <div class="flex md:flex-row flex-col justify-between items-end  space-x-10 ">
+                <!-- Malaysia left -->
                 <div
-                    class="absolute flex justify-center items-center inset-0 opacity-0 group-hover:opacity-100 duration-100 bg-black/60">
-                    <div class="w-[200px] text-center text-white">
-                        <p>MACHINE DATA & WORKING CAPACITY</p>
-                        <i class="mt-2 fa-solid fa-arrow-right  text-xl rotate-0  duration-200"></i>
+                    class="md:w-[700px] w-full h-[120px]   relative border-b-[0.5px] md:border-white/80 border-white/0  flex justify-between items-end text-white font-light">
+                    <div class="pb-5">
+                        <h4 class="text-sm mb-3" data-i18n="footer_headquarter"> HEADQUARTER</h4>
+                        <p class="font-semibold text-white">PHH METAL 1 SDN BHD <span
+                                class="text-[10px]  text-white/80 font-thin">
+                                (176257-T)</span></p>
+                        <p class=""><span class="font-semibold text-white">T</span> +60 3 8068 7000 | <span
+                                class="font-semibold text-white">E</span> sales@phh.com.my
+                            | <span class="font-semibold text-white">W</span> www.phh.com.my</p>
+                        <p>Wisma PHH, Jalan PPU 3, Taman Perindustrian Puchong Utama, 47100 Selangor, Malaysia.</p>
+                    </div>
+                    <div class="flex flex-col items-center ml-4 pt-5 md:h-[120px] h-[80px]">
+                        <img class="w-12" src="https://upload.wikimedia.org/wikipedia/commons/6/66/Flag_of_Malaysia.svg"
+                             alt="">
+                        <p class="text-xs font-light mt-1">MALAYSIA</p>
                     </div>
                 </div>
-            </a>
 
-            <!-- MIlling -->
-            <a href="/src/html/machineData.html#milling"
-                class="relative w-full md:flex-1 flex-none md:h-auto h-[300px] group md:border-[0.25px] border-none md:border-white ">
-                <img class="object-cover w-full h-full object-[50%_100%]" src="/assets/img/milling-img.png" alt="">
+                <!-- Malaysia 2 right -->
                 <div
-                    class="absolute flex justify-center items-center inset-0 opacity-0 group-hover:opacity-100 duration-100 bg-black/60">
-                    <div class="w-[200px] text-center text-white">
-                        <p>MILLING</p>
-                        <i class="mt-2 fa-solid fa-arrow-right  text-xl rotate-0  duration-200"></i>
+                    class="md:mt-0 mt-5  md:w-[700px] w-full md:h-[120px] h-[80px]  border-b-[0.5px]  border-white/80    flex justify-between items-end text-white font-light ">
+                    <div class="pb-5">
+                        <p class="font-semibold text-white ">PROTECH TOOL AND DIE SDN BHD <span
+                                class="text-[10px] text-white/80 font-thin">(176257-T)</span>
+                        </p>
+                        <p><span class="font-semibold text-white">T</span> +60 3 5102 9505 | <span
+                                class="font-semibold text-white">E</span>
+                            info@phhmetal1.com
+                            | <span class="font-semibold text-white">W</span> www.protechdm.com.my</p>
+                        <p>No.7, Jalan Mandolin 33/5, Seksyen 33, 40400 Shah Alam, Selangor, Malaysia.</p>
                     </div>
-                </div>
-            </a>
-
-            <!-- Grinding-Packaging -->
-            <a href="/src/html/machineData.html#grinding"
-                class="relative w-full h-[260px] group md:border-[0.25px] border-none md:border-white ">
-                <img class="object-cover w-full h-full md:object-[50%_100%] object-[50%_40%]"
-                    src="/assets/img/menu-33.png" alt="">
-                <div
-                    class="absolute flex justify-center items-center inset-0 opacity-0 group-hover:opacity-100 duration-100 bg-black/60">
-                    <div class="w-[200px] text-center text-white">
-                        <p>GRINDING</p>
-                        <i class="mt-2 fa-solid fa-arrow-right  text-xl rotate-0  duration-200"></i>
-                    </div>
-                </div>
-            </a>
-        </div>
-
-        <!-- Number 4 -> Aerospacec Division = 1Page -->
-        <a href="/src/html/aerospace.html"
-            class="relative flex flex-col group md:border-[0.25px] border-none md:border-white  md:h-full h-[300px]">
-            <h1 class="absolute flex md:justify-center justify-start md:pl-0 pl-4 items-start pt-3 w-full inset-0 text-center lg:text-xl md:text-base sm:text-2xl text-xl text-white tracking-widest leading-snug"
-                data-i18n="home_aerospace_div">
-                AEROSPACE DIVISION</h1>
-            <img class="w-full h-full object-cover md:object-[50%_100%] object-[50%_100%]" src="/assets/img/menu-4.jpg"
-                alt="">
-
-            <div
-                class="absolute flex justify-center items-center inset-0 opacity-0 group-hover:opacity-100 duration-100 bg-black/60">
-                <div class="w-[200px] text-center text-white">
-                    <p>AEROSPACE
-                        DIVISION</p>
-                    <i class="mt-2 fa-solid fa-arrow-right  text-xl rotate-0  duration-200"></i>
-                </div>
-            </div>
-        </a>
-
-        <!-- Number 5 -> SmartWareHouse = 1Page -->
-        <a href="/src/html/smartWareHouse.html"
-            class="relative group md:border-[0.25px] border-none md:border-white  md:h-full h-[300px]">
-            <div
-                class="absolute flex md:justify-center justify-start items-start lg:pt-5 pt-8 w-full xl2:pl-0 pl-4 pr-1 inset-0 tracking-widest">
-                <ol class="list-disc list-inside md:text-sm sm:text-xl text-base text-white text-start leading-snug">
-                    <li data-i18n="home_smart_warehouse">SMART WAREHOUSE</li>
-                    <li data-i18n="home_vendor_inventory">VENDOR-MANAGED INVENTORY</li>
-                </ol>
-            </div>
-            <img class="w-full h-full object-cover md:object-[60%_100%] object-[50%_0%]"
-                src="/assets/img/smartwarehouse-img.png" alt="">
-            <div
-                class="absolute flex justify-center items-center inset-0 opacity-0 group-hover:opacity-100 duration-100 bg-black/60">
-                <div class="w-[200px] text-center text-white">
-                    <p>SMART WAREHOUSE, VENDOR-MANAGED INVENTORY</p>
-                    <i class="mt-2 fa-solid fa-arrow-right  text-xl rotate-0  duration-200"></i>
-                </div>
-            </div>
-        </a>
-    </section>
-
-    <!-- Certificate Section -->
-    <section class="w-full  mx-auto px-4 py-32 bg-white">
-
-        <!-- title -->
-        <div class="flex justify-center items-center w-full mb-14">
-            <h3 class="text-2xl text-navBlue tracking-widest" data-i18n="certifications_title">CERTIFICATIONS</h3>
-        </div>
-
-        <!-- Certificate List -->
-        <div class="flex flex-col md:flex-row flex-wrap justify-center items-center gap-y-12 gap-x-14 xl:gap-x-52">
-
-            <!-- Sertifikat AS9100D -->
-            <button class="open-popup flex flex-col items-center text-end w-[300px] bg-white p-1"
-                data-img='["/assets/img/novostar2015-img.png","/assets/img/novostar2016-img.png"]'
-                data-pdf='["/assets/pdf/NovaStar2015-Certificate.pdf","/assets/pdf/NovaStar2016-Certificate.pdf"]'>
-                <img src="/assets/img/AS9100D-img.png" alt="AS9100D Certificate" class="  ">
-                <h3 class="mt-5 font-medium text-2xl text-[#002E5F]">AS 9100:2016</h3>
-            </button>
-
-            <!-- GCL International -->
-            <button class="open-popup flex flex-col items-center text-center w-[300px] bg-white p-1"
-                data-img='["/assets/img/gcl2015-img.png", "/assets/img/gcl2015-img-no2.png"]'
-                data-pdf='["/assets/pdf/GCL-Certificate.pdf", "/assets/pdf/SERTIFIKAT-ISO9001-PTPRO-TECH-TOOL-AND-DIE.pdf"]'>
-                <img src="/assets/img/CGL-img.png" alt="GCL Certificate" class=" ">
-                <h3 class="mt-5 font-medium text-2xl text-[#005097]">ISO 9001:2015</h3>
-            </button>
-        </div>
-    </section>
-
-    <!-- pop up Certificate before Download -->
-    <div id="popup" onclick="closePopup()"
-        class="fixed hidden flex justify-center items-center z-50 inset-0 bg-black/50">
-
-        <div onclick="event.stopPropagation()" class="p-5 bg-black/60">
-            <div class="overflow-x-scroll md:w-auto w-80 h-auto">
-                <div id="popup-content" class="flex items-center space-x-5 mb-5 w-max">
-                    <!-- Gambar akan dimasukkan lewat JavaScript -->
-                </div>
-            </div>
-
-            <div id="popup-buttons" class="flex flex-wrap justify-center items-center gap-5">
-                <!-- Tombol download juga dari JavaScript -->
-            </div>
-            <div class="w-full mt-3 text-center">
-                <button onclick="closePopup()"
-                    class="text-white/80 hover:text-white/40 text-lg underline">close</button>
-            </div>
-        </div>
-    </div>
-
-    <!-- Footer Section -->
-    <footer class=" lg:px-16 md:px-10 px-4 py-7 text-xs font-light text-white  bg-navBlue ">
-
-        <div class="flex md:flex-row flex-col justify-between items-end  space-x-10 ">
-            <!-- Malaysia left -->
-            <div
-                class="md:w-[700px] w-full h-[120px]   relative border-b-[0.5px] md:border-white/80 border-white/0  flex justify-between items-end text-white font-light">
-                <div class="pb-5">
-                    <h4 class="text-sm mb-3" data-i18n="footer_headquarter"> HEADQUARTER</h4>
-                    <p class="font-semibold text-white">PHH METAL 1 SDN BHD <span
-                            class="text-[10px]  text-white/80 font-thin">
-                            (176257-T)</span></p>
-                    <p class=""><span class="font-semibold text-white">T</span> +60 3 8068 7000 | <span
-                            class="font-semibold text-white">E</span> sales@phh.com.my
-                        | <span class="font-semibold text-white">W</span> www.phh.com.my</p>
-                    <p>Wisma PHH, Jalan PPU 3, Taman Perindustrian Puchong Utama, 47100 Selangor, Malaysia.</p>
-                </div>
-                <div class="flex flex-col items-center ml-4 pt-5 md:h-[120px] h-[80px]">
-                    <img class="w-12" src="https://upload.wikimedia.org/wikipedia/commons/6/66/Flag_of_Malaysia.svg"
-                        alt="">
-                    <p class="text-xs font-light mt-1">MALAYSIA</p>
-                </div>
-            </div>
-
-            <!-- Malaysia 2 right -->
-            <div
-                class="md:mt-0 mt-5  md:w-[700px] w-full md:h-[120px] h-[80px]  border-b-[0.5px]  border-white/80    flex justify-between items-end text-white font-light ">
-                <div class="pb-5">
-                    <p class="font-semibold text-white ">PROTECH TOOL AND DIE SDN BHD <span
-                            class="text-[10px] text-white/80 font-thin">(176257-T)</span>
-                    </p>
-                    <p><span class="font-semibold text-white">T</span> +60 3 5102 9505 | <span
-                            class="font-semibold text-white">E</span>
-                        info@phhmetal1.com
-                        | <span class="font-semibold text-white">W</span> www.protechdm.com.my</p>
-                    <p>No.7, Jalan Mandolin 33/5, Seksyen 33, 40400 Shah Alam, Selangor, Malaysia.</p>
-                </div>
-                <div class="flex flex-col items-center ml-4 md:h-[120px] h-[80px]  pt-5">
-                    <img class="w-12" src="https://upload.wikimedia.org/wikipedia/commons/6/66/Flag_of_Malaysia.svg"
-                        alt="">
-                    <p class="text-xs font-light mt-1">MALAYSIA</p>
-                </div>
-            </div>
-        </div>
-
-        <div class="flex md:flex-row flex-col justify-between  md:space-x-10 space-x-0 ">
-            <!-- Indonesia -->
-            <div class="md:w-[700px] w-full relative pt-5 flex justify-between text-white">
-                <div class="">
-                    <p class="font-semibold text-white">PT PHH SPECIAL STEEL <span
-                            class="text-[10px] text-white/80 font-thin">(18835/BH 05
-                            09/VM/2011)</span></p>
-                    <p><span class="font-semibold text-white">T</span> +62 21 2808 5200 | <span
-                            class="font-semibold text-white">E</span>
-                        sales@phh.co.id
-                        | <span class="font-semibold text-white ">W</span> www.phh.co.id</p>
-                    <p>Blok F25-09J, Jl.Sungkai, Delta Silicon 3, Lippo Cikarang, Bekasi 17550, Indonesia.</p>
-                </div>
-                <div class="flex flex-col items-center ml-4">
-                    <img class="w-12"
-                        src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Flag_of_Indonesia.svg/1920px-Flag_of_Indonesia.svg.png?_=20200822164827"
-                        alt="">
-                    <p class="text-xs font-light text-center mt-1">INDONESIA</p>
-                </div>
-            </div>
-            <!-- Contact, copyright, ect -->
-            <div class="mt-5 md:w-[700px] w-full ">
-                <p class="font-semibold">Follow Us</p>
-                <div class="flex space-x-5 py-2  text-lg">
-                    <a href="https://www.instagram.com/phhmetal1sdnbhd/" target="_blank">
-                        <i class="fa-brands fa-instagram"></i>
-                    </a>
-                    <a href="https://www.facebook.com/profile.php?id=61553394089567" target="_blank">
-                        <i class="fa-brands fa-facebook-f"></i>
-                    </a>
-                    <a href="https://www.tiktok.com/@phhmetal1" target="_blank">
-                        <i class="fa-brands fa-tiktok"></i>
-                    </a>
-                    <a href="https://www.youtube.com/@MarketingPHH" target="_blank">
-                        <i class="fa-brands fa-youtube"></i>
-                    </a>
-                    <a href="https://www.linkedin.com/in/phh-metal-1-47537b317/" target="_blank">
-                        <i class="fa-brands fa-linkedin-in"></i>
-                    </a>
-                    <a href="https://wa.link/s20edj" target="_blank" class="">
-                        <i class="fa-brands fa-whatsapp"></i>
-                    </a>
-                </div>
-                <div class="flex justify-between items-center mt-2 text-white">
-                    <p class="text-xs tracking-wide" data-i18n="footer_copyright">© PHH Metal. All rights reserved 2023.</p>
-                    <div class="flex space-x-2">
-                        <button class="text-xs" data-i18n="footer_privacy_policy">Privacy Policy</button>
-                        <p>|</p>
-                        <button class="text-xs" data-i18n="footer_terms_of_use">Terms of Use</button>
+                    <div class="flex flex-col items-center ml-4 md:h-[120px] h-[80px]  pt-5">
+                        <img class="w-12" src="https://upload.wikimedia.org/wikipedia/commons/6/66/Flag_of_Malaysia.svg"
+                             alt="">
+                        <p class="text-xs font-light mt-1">MALAYSIA</p>
                     </div>
                 </div>
             </div>
-        </div>
 
-    </footer>
+            <div class="flex md:flex-row flex-col justify-between  md:space-x-10 space-x-0 ">
+                <!-- Indonesia -->
+                <div class="md:w-[700px] w-full relative pt-5 flex justify-between text-white">
+                    <div class="">
+                        <p class="font-semibold text-white">PT PHH SPECIAL STEEL <span
+                                class="text-[10px] text-white/80 font-thin">(18835/BH 05
+                                09/VM/2011)</span></p>
+                        <p><span class="font-semibold text-white">T</span> +62 21 2808 5200 | <span
+                                class="font-semibold text-white">E</span>
+                            sales@phh.co.id
+                            | <span class="font-semibold text-white ">W</span> www.phh.co.id</p>
+                        <p>Blok F25-09J, Jl.Sungkai, Delta Silicon 3, Lippo Cikarang, Bekasi 17550, Indonesia.</p>
+                    </div>
+                    <div class="flex flex-col items-center ml-4">
+                        <img class="w-12"
+                             src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9f/Flag_of_Indonesia.svg/1920px-Flag_of_Indonesia.svg.png?_=20200822164827"
+                             alt="">
+                        <p class="text-xs font-light text-center mt-1">INDONESIA</p>
+                    </div>
+                </div>
+                <!-- Contact, copyright, ect -->
+                <div class="mt-5 md:w-[700px] w-full ">
+                    <p class="font-semibold">Follow Us</p>
+                    <div class="flex space-x-5 py-2  text-lg">
+                        <a href="https://www.instagram.com/phhmetal1sdnbhd/" target="_blank">
+                            <i class="fa-brands fa-instagram"></i>
+                        </a>
+                        <a href="https://www.facebook.com/profile.php?id=61553394089567" target="_blank">
+                            <i class="fa-brands fa-facebook-f"></i>
+                        </a>
+                        <a href="https://www.tiktok.com/@phhmetal1" target="_blank">
+                            <i class="fa-brands fa-tiktok"></i>
+                        </a>
+                        <a href="https://www.youtube.com/@MarketingPHH" target="_blank">
+                            <i class="fa-brands fa-youtube"></i>
+                        </a>
+                        <a href="https://www.linkedin.com/in/phh-metal-1-47537b317/" target="_blank">
+                            <i class="fa-brands fa-linkedin-in"></i>
+                        </a>
+                        <a href="https://wa.link/s20edj" target="_blank" class="">
+                            <i class="fa-brands fa-whatsapp"></i>
+                        </a>
+                    </div>
+                    <div class="flex justify-between items-center mt-2 text-white">
+                        <p class="text-xs tracking-wide" data-i18n="footer_copyright">© PHH Metal. All rights reserved 2023.</p>
+                        <div class="flex space-x-2">
+                            <button class="text-xs" data-i18n="footer_privacy_policy">Privacy Policy</button>
+                            <p>|</p>
+                            <button class="text-xs" data-i18n="footer_terms_of_use">Terms of Use</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
 
-    <script>
-        // Carousel functionality
-        const track = document.getElementById('carousel-track');
-        const videos = track.querySelectorAll('video');
-        const dots = document.querySelectorAll('.dot');
-        const dotContainer = document.getElementById('dot-container');
-        const innerCircle = document.getElementById('inner-circle');
-        let index = 0;
+        </footer>
 
-        function updateSlider(newIndex) {
-            // Pause all videos
-            videos.forEach((video) => {
-                video.pause();
-                video.currentTime = 0;
+        <script>
+            // Carousel functionality
+            const track = document.getElementById('carousel-track');
+            const videos = track.querySelectorAll('video');
+            const dots = document.querySelectorAll('.dot');
+            const dotContainer = document.getElementById('dot-container');
+            const innerCircle = document.getElementById('inner-circle');
+            let index = 0;
+
+            function updateSlider(newIndex) {
+                // Pause all videos
+                videos.forEach((video) => {
+                    video.pause();
+                    video.currentTime = 0;
+                });
+
+                // Slide track
+                track.style.transform = `translateX(-${newIndex * 100}%)`;
+
+                // Play current
+                setTimeout(() => {
+                    videos[newIndex].play();
+                }, 700); // match transition
+
+                // Update dots
+                dots.forEach((dot, i) => {
+                    const span = dot.querySelector('span');
+                    if (i === newIndex) {
+                        span.classList.add('bg-white');
+                        span.classList.remove('bg-white/60');
+                    } else {
+                        span.classList.remove('bg-white');
+                        span.classList.add('bg-white/60');
+                    }
+                });
+
+                // Move inner circle to the selected dot
+                const selectedDot = dots[newIndex];
+                const dotRect = selectedDot.getBoundingClientRect();
+                const containerRect = dotContainer.getBoundingClientRect();
+                const offset = dotRect.left - containerRect.left;
+                innerCircle.style.transform = `translateX(${offset}px)`;
+
+                index = newIndex;
+            }
+
+            // Dot click
+            dots.forEach(dot => {
+                dot.addEventListener('click', (e) => {
+                    e.preventDefault();
+                    const idx = parseInt(dot.dataset.index);
+                    updateSlider(idx);
+                });
             });
 
-            // Slide track
-            track.style.transform = `translateX(-${newIndex * 100}%)`;
+            // Controls (if you add prev/next button, add their logic here)
 
-            // Play current
-            setTimeout(() => {
-                videos[newIndex].play();
-            }, 700); // match transition
-
-            // Update dots
-            dots.forEach((dot, i) => {
-                const span = dot.querySelector('span');
-                if (i === newIndex) {
-                    span.classList.add('bg-white');
-                    span.classList.remove('bg-white/60');
-                } else {
-                    span.classList.remove('bg-white');
-                    span.classList.add('bg-white/60');
-                }
+            // Auto move after video ends (loop to first if last)
+            videos.forEach((video, idx) => {
+                video.addEventListener('ended', () => {
+                    let nextIndex = (idx + 1) % videos.length;
+                    updateSlider(nextIndex);
+                });
             });
 
-            // Move inner circle to the selected dot
-            const selectedDot = dots[newIndex];
-            const dotRect = selectedDot.getBoundingClientRect();
-            const containerRect = dotContainer.getBoundingClientRect();
-            const offset = dotRect.left - containerRect.left;
-            innerCircle.style.transform = `translateX(${offset}px)`;
-
-            index = newIndex;
-        }
-
-        // Dot click
-        dots.forEach(dot => {
-            dot.addEventListener('click', (e) => {
-                e.preventDefault();
-                const idx = parseInt(dot.dataset.index);
-                updateSlider(idx);
-            });
-        });
-
-        // Controls (if you add prev/next button, add their logic here)
-
-        // Auto move after video ends (loop to first if last)
-        videos.forEach((video, idx) => {
-            video.addEventListener('ended', () => {
-                let nextIndex = (idx + 1) % videos.length;
-                updateSlider(nextIndex);
-            });
-        });
-
-        // Start autoplay
-        updateSlider(0);
+            // Start autoplay
+            updateSlider(0);
 
 
-        // Audio video only for MAINPAGE
-        const audio = document.getElementById("bg-audio");
-        const muteBtn = document.getElementById("mute-btn");
-        let isMuted = true;
+            // Audio video only for MAINPAGE
+            const audio = document.getElementById("bg-audio");
+            const muteBtn = document.getElementById("mute-btn");
+            let isMuted = true;
 
-        // Set ikon awal
-        muteBtn.innerHTML = `<img src="/assets/img/audio-Off-img.png" class="w-6 h-6">`;
-
-        // Coba autoplay audio
-        audio.play().then(() => {
+            // Set ikon awal
             muteBtn.innerHTML = `<img src="/assets/img/audio-Off-img.png" class="w-6 h-6">`;
-        }).catch(() => {
-            muteBtn.innerHTML = `<img src="/assets/img/audio-Off-img.png" class="w-6 h-6">`;
-        });
 
-        // Klik tombol mute/unmute
-        muteBtn.addEventListener("click", () => {
-            isMuted = !isMuted;
-            audio.muted = isMuted;
-            muteBtn.innerHTML = isMuted ?
-                `<img src="/assets/img/audio-Off-img.png" class="w-6 h-6">` :
-                `<img src="/assets/img/audio-On-img.png" class="w-6 h-6">`;
+            // Coba autoplay audio
+            audio.play().then(() => {
+                muteBtn.innerHTML = `<img src="/assets/img/audio-Off-img.png" class="w-6 h-6">`;
+            }).catch(() => {
+                muteBtn.innerHTML = `<img src="/assets/img/audio-Off-img.png" class="w-6 h-6">`;
+            });
 
-            if (audio.paused) audio.play();
-        });
+            // Klik tombol mute/unmute
+            muteBtn.addEventListener("click", () => {
+                isMuted = !isMuted;
+                audio.muted = isMuted;
+                muteBtn.innerHTML = isMuted ?
+                        `<img src="/assets/img/audio-Off-img.png" class="w-6 h-6">` :
+                        `<img src="/assets/img/audio-On-img.png" class="w-6 h-6">`;
 
-        audio.addEventListener('ended', () => {
-            audio.currentTime = 0;
-            audio.play();
-        });
-    </script>
+                if (audio.paused)
+                    audio.play();
+            });
 
-</body>
+            audio.addEventListener('ended', () => {
+                audio.currentTime = 0;
+                audio.play();
+            });
+        </script>
+
+    </body>
 
 </html>

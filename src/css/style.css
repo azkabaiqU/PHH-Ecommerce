@@ -1,7 +1,7 @@
 * {
     /* font-family: helveticaNeue; */
     /* font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif; */
-      font-family: Arial, Helvetica, sans-serif;
+    font-family: Arial, Helvetica, sans-serif;
 
 }
 
@@ -26,7 +26,7 @@
 }
 /* anti scroll when they click android menu */
 .noscroll {
-  overflow: hidden;
+    overflow: hidden;
 }
 
 
@@ -34,10 +34,198 @@
 
 /* Font Helvetica Neue MEDIUM */
 @font-face {
-  font-family: 'helveticaNeueMedium';
-  src: url('/assets/fonts/HelveticaNeueMedium.otf') format('opentype');
-  font-weight: bold; 
+    font-family: 'helveticaNeueMedium';
+    src: url('/assets/fonts/HelveticaNeueMedium.otf') format('opentype');
+    font-weight: bold;
+    font-style: normal;
+}
+@font-face {
+  font-display: swap;
+  font-family: 'Barlow Condensed';
   font-style: normal;
+  font-weight: 400;
+  src: url('/assets/fonts/barlow-condensed-v13-latin-regular.woff2') format('woff2');
+}
+@font-face {
+  font-display: swap;
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-weight: 600;
+  src: url('/assets/fonts/barlow-condensed-v13-latin-600.woff2') format('woff2');
+}
+@font-face {
+  font-display: swap;
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-weight: 700;
+  src: url('/assets/fonts/barlow-condensed-v13-latin-700.woff2') format('woff2');
+}
+@font-face {
+  font-display: swap;
+  font-family: 'Barlow Condensed';
+  font-style: normal;
+  font-weight: 800;
+  src: url('/assets/fonts/barlow-condensed-v13-latin-800.woff2') format('woff2');
 }
 
+.anniv-badge {
+  container-type: size;
+  display: flex;
+  align-items: flex-end;
+  justify-content: flex-end;
+  padding: 1rem;
+}
+.anniv-logo {
+  container-type: size;
+  display: flex;
+  align-items: flex-start;
+  justify-content: flex-start;
+  padding: 1rem;
+}
 
+@media (max-width: 767px) {
+  .anniv-badge {
+    display: none;
+  }
+  .anniv-logo {
+    align-items: flex-start;
+    justify-content: flex-start;
+    padding: 0.75rem;
+  }
+}
+
+.anniv-badge-about {
+  container-type: size;
+  display: none;
+  align-items: flex-end;
+  justify-content: flex-end;
+  padding: 1rem;
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+@media (max-width: 767px) {
+  .anniv-badge-about {
+    display: flex;
+  }
+}
+
+.anniv-logo__logo {
+  width: 100%;
+  max-width: 70cqw;
+  color: #ffffff;
+  justify-content: start;
+  text-align: right;
+}
+.anniv-badge__poster {
+  width: max-content;
+  max-width: 70cqw;
+  color: #ffffff;
+  font-family: 'Barlow Condensed', Arial, sans-serif;
+  font-weight: 600;
+  justify-content: end;
+  text-align: right;
+}
+
+.anniv-badge__5,
+.anniv-badge__1,
+.anniv-badge__years,
+.anniv-badge__since,
+.anniv-badge__founded {
+  font-family: 'Barlow Condensed', Arial, sans-serif;
+}
+
+.anniv-badge__row {
+  display: flex;
+  align-items: flex-start;
+  justify-content: end;
+  text-align: right;
+}
+
+.anniv-badge__col5 {
+  display: flex;
+  flex-direction: column;
+}
+
+.anniv-badge__5,
+.anniv-badge__1 {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: 'tnum' 1;
+}
+
+.anniv-badge__5 {
+  font-size: 29.3cqh;
+  line-height: 0.72;
+  flex: 0 0 auto;
+  margin-right: -3cqh;
+  transform: scaleY(1.144);
+  transform-origin: top center;
+  align-self: flex-start;
+  width: auto;
+}
+
+.anniv-badge__stack {
+  display: flex;
+  flex-direction: column;
+  margin-left: -3cqh;
+  margin-right: 1cqh;
+}
+
+.anniv-badge__1 {
+  font-size: 29.3cqh;
+  line-height: 0.72;
+  align-self: flex-start;
+  width: auto;
+}
+
+/* text-justify: inter-character DIHAPUS di sini - tidak jalan di Safari/iOS
+   (WebKit tidak support fitur ini sama sekali). Peregangan huruf sekarang
+   sepenuhnya dihitung & di-apply lewat JS (lihat justifyWordToWidth di
+   anniv-auto-update.js), supaya hasilnya konsisten di semua browser
+   termasuk iPhone. */
+
+.anniv-badge__years {
+  font-size: 3.5cqh;
+  padding-top: 2.4cqh;
+  line-height: 0.72;
+  padding-left: 2cqh;
+  padding-right: 0.9cqh;
+  white-space: nowrap;
+  text-align: right;
+  align-self: flex-start;
+  width: auto;
+}
+
+.anniv-badge__since {
+  font-size: 3.4cqh;
+  line-height: 1;
+  padding-top: 0.5cqh;
+  padding-right: 0.9cqh;
+  font-weight: 700;
+  white-space: nowrap;
+  text-align: right;
+  align-self: flex-start;
+  width: auto;
+}
+.anniv-badge__founded {
+  font-size: 3.4cqh;
+  line-height: 1;
+  padding-top: 0.5cqh;
+  padding-left: 2cqh;
+  padding-right: 0.9cqh;
+  font-weight: 700;
+  white-space: nowrap;
+  text-align: right;
+  align-self: flex-start;
+  width: auto;
+}
+
+.anniv-badge__col5 .anniv-badge__since {
+  display: block;
+  margin-top: 4.92cqh;
+}
+
+.anniv-badge__stack .anniv-badge__founded {
+  display: block;
+}
